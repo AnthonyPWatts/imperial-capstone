@@ -7,7 +7,11 @@ function remained at intake, including Week 10.
 [Round 9 results](../submissions/round-09-results.json)
 
 The project owner confirmed the Week 10 submission on 28 November 2026.
-Round 10 results are pending, and three queries remain per function.
+The 30 November results matched all eight inputs and brought the official
+total to 255. Three queries remain per function. The tables below document
+the evidence available when the Week 10 queries were chosen.
+[Round 10 observations](../notebooks/round_10_observations.ipynb) ·
+[Week 10 forecasts against returns](../notebooks/round_10_forecast_review.ipynb) ·
 [Week 10 submission record](../submissions/Week_10/README.md)
 
 The pooled snapshot adds 243 published peer returns, including 26 newly

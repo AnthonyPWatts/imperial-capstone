@@ -1,10 +1,10 @@
 # Stage 2: choosing the next experiment
 
-**Week 10 submitted on 28 November 2026.** Results are pending and
-three queries remain per function. All eight Week 9 returns received on
-25 November matched the submitted batch, bringing the total to
-**247 official observations**.
-[Round 9 results](submissions/round-09-results.json) ·
+**Round 10 evaluated on 30 November 2026.** Functions 1, 2, 6, 7 and 8 set new
+bests. There are **255 official observations** and three queries left per function.
+[Observation notebook](notebooks/round_10_observations.ipynb) ·
+[Forecast review notebook](notebooks/round_10_forecast_review.ipynb) ·
+[Round 10 results](submissions/round-10-results.json) ·
 [Week 10 review](results/week-10-review.md) ·
 [Week 10 submitted inputs and decision record](submissions/Week_10/README.md)
 

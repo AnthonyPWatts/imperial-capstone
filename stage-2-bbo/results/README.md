@@ -1,7 +1,11 @@
 # Results
 
-**Week 10 submitted, awaiting results.** All eight inputs were confirmed on
-28 November 2026. Three queries remain per function.
+**Round 10 evaluated on 30 November 2026.** All eight inputs matched the
+submitted batch. Five functions set new bests and the official total reached
+**255 observations**. Three queries remain per function.
+[Observation notebook](../notebooks/round_10_observations.ipynb) ·
+[Forecast review notebook](../notebooks/round_10_forecast_review.ipynb) ·
+[Round 10 results](../submissions/round-10-results.json) ·
 [Week 10 submission record](../submissions/Week_10/README.md)
 
 **Week 9 evaluated.** The [round 9 record](../submissions/round-09-results.json)

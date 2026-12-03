@@ -5,11 +5,12 @@ Certificate in Machine Learning and Artificial Intelligence.
 
 ## Current Stage 2 status
 
-**Week 10 submitted on 28 November 2026.** Round 10 results are pending,
-and three queries remain per function. The latest feedback arrived on
-**25 November 2026 at 12:51 GMT**, bringing the total to **247 official
-observations through round 9**.
-[Round 9 results](stage-2-bbo/submissions/round-09-results.json) ·
+**Round 10 evaluated on 30 November 2026.** All eight returned inputs matched
+the submission. There are **255 official observations** and three queries
+left per function.
+[Observation notebook](stage-2-bbo/notebooks/round_10_observations.ipynb) ·
+[Forecast review notebook](stage-2-bbo/notebooks/round_10_forecast_review.ipynb) ·
+[Round 10 results](stage-2-bbo/submissions/round-10-results.json) ·
 [Week 10 review](stage-2-bbo/results/week-10-review.md) ·
 [Week 10 submitted inputs and decision record](stage-2-bbo/submissions/Week_10/README.md)
 The dated Module 14 summary below remains a separate historical snapshot.

@@ -7,6 +7,14 @@ Use [`Shared/`](Shared/README.md) for helpers reused by several functions and
 weeks. The shared-helper guide lists the modelling and plotting modules.
 Weekly notebooks retain their data, assumptions, teaching steps and decisions.
 
+## Round 10 return
+
+- [Official observations](round_10_observations.ipynb) compares each of the eight returns with its previous best.
+- [Forecast review](round_10_forecast_review.ipynb) compares the returned scores with the predictions saved for the exact submitted inputs on 25 November.
+
+Both notebooks include their executed tables. To rerun them, select the
+Capstone environment. Their inputs are included in this repository.
+
 ## Week 10 reviews
 
 Start with the [eight weekly decision notebooks](../results/week-10-review.md#weekly-decision-notebooks).

@@ -60,7 +60,9 @@ def load_data(stage, function):
     stage = Path(stage)
     dimension = len(SETTINGS[function][0])
     columns = [f"x{i + 1}" for i in range(dimension)]
-    own_path = stage / f"data/accumulated/function_{function}/observations.csv"
+    week = stage / "notebooks" / f"Function_{function}" / "Week_10"
+    official = week / "official" if function <= 4 else week
+    own_path = official / "observations.csv"
     pool_root = stage / "data/cohort/2026-11-25"
     archive_root = stage / "data/historical-cohort/2024"
     snapshot = json.loads((pool_root / "dataset-audit.json").read_text(encoding="utf-8"))

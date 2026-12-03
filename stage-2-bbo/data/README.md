@@ -7,8 +7,8 @@ The [Module 14 overview](../README.md) and strategy reflection use the fixed
 through round 2**, with 12, 12, 17, 32, 22, 22, 32 and 42 rows for Functions 1–8.
 The submitted Week 3 queries were selected from that evidence.
 
-The accumulated data include the eighth-query return. Week 5–9 snapshots
-contain returns through rounds 4–8 respectively. Use the Week 3 snapshots
+The accumulated data include the tenth-query return. Week 5–10 snapshots
+contain returns through rounds 4–9 respectively. Use the Week 3 snapshots
 to reproduce the Module 14 decisions.
 
 ## Source data and recovery
@@ -49,7 +49,24 @@ The local `import-verification-2026-09-24.json` records file hashes and checks.
 See the [intake notes](../docs/module-12-intake.md) for the official data link and
 submission rules. Do not add the supplied arrays to the repository.
 
-## Current accumulated observations through round 9
+## Current accumulated observations through round 10
+
+The return received on **30 November 2026 at 09:11 GMT** adds one measurement
+per function. The cumulative attachments agree with rounds 1–9 and all eight
+new inputs match the confirmed Week 10 submission. The 255 official rows in
+`accumulated/` comprise **20, 20, 25, 40, 30, 30, 40 and 50** observations for
+Functions 1–8. The [round 10 record](../submissions/round-10-results.json)
+contains the full-precision scores and source hashes.
+
+With the original attachments and source metadata in `rounds/round-01/`
+through `rounds/round-10/` and the starter arrays in place, rebuild the
+current CSVs and arrays from the Capstone root.
+
+~~~powershell
+.\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 10
+~~~
+
+## Previous accumulated observations through round 9
 
 The Week 9 results arrived on **25 November 2026 at 12:51 GMT**. The original
 cumulative attachments match all eight preceding rounds. All eight latest
@@ -59,17 +76,12 @@ preserves full-precision returns and source hashes.
 
 The local folder `rounds/round-09/` holds the original attachments
 (3,755 and 1,469 bytes), the sixteen result lines and source metadata.
-Rebuild the accumulated arrays and CSVs from the Capstone root with
-
-~~~powershell
-.\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 9
-~~~
 
 ## Week 10 notebook snapshots
 
 Functions 1–4 use `notebooks/Function_N/Week_10/official/observations.csv`.
-Functions 5–8 use `notebooks/Function_N/Week_10/observations.csv`. Copy the
-round 9 accumulated CSVs to those paths. The files contain **19, 19, 24, 39,
+Functions 5–8 use `notebooks/Function_N/Week_10/observations.csv`. These
+snapshots end at round 9. The files contain **19, 19, 24, 39,
 29, 29, 39 and 49** official observations respectively.
 
 For Functions 1–4, the retained-peer comparison appends the same **6, 5, 5

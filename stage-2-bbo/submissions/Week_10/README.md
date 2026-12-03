@@ -2,8 +2,10 @@
 
 **Submission confirmed on 28 November 2026.** The project owner confirmed
 submission of all eight inputs in the [saved batch](submissions.txt).
-Round 10 results are pending. Round 9 remains the latest confirmed feedback,
-with **247 official observations**. Three queries remain per function.
+The **30 November 2026** results matched all eight submitted inputs, bringing
+the official total to **255 observations**. The [forecast review](../../notebooks/round_10_forecast_review.ipynb)
+compares those returns with the estimates recorded before submission.
+[Official results](../round-10-results.json) ·
 [Submission confirmation](submission-confirmation.json)
 
 ## Decision record from 25 November

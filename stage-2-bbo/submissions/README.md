@@ -14,8 +14,9 @@ submission and peer-comment completion are not yet confirmed in the project reco
 
 ## Copy-and-paste portal inputs
 
-**Week 10 submitted, awaiting results.** The project owner confirmed all
-eight inputs on 28 November 2026. Three queries remain per function.
+**Round 10 evaluated on 30 November 2026.** All eight returned inputs matched
+the batch submitted on 28 November. Three queries remain per function.
+[Official results](round-10-results.json) ·
 [Submitted inputs](Week_10/submissions.txt) ·
 [Submission confirmation](Week_10/submission-confirmation.json) ·
 [Decision record](Week_10/README.md)
@@ -86,11 +87,18 @@ submission timestamp was not supplied. Eight future queries remain per function.
 The
 [proposal record](Week_05/proposals.json) preserves evidence and source hashes.
 
-## Latest evaluation through round 9
+## Latest evaluation through round 10
+
+The [round 10 record](round-10-results.json) brings the official total to
+255 observations. Functions 1, 2, 6, 7 and 8 improved their previous bests.
+The [forecast review](../notebooks/round_10_forecast_review.ipynb) compares
+all eight outcomes with the predictions recorded before submission.
+
+## Round 9 evaluation
 
 The [round 9 record](round-09-results.json) contains the eight returns
 received on 25 November 2026. All inputs match the submitted batch.
-The official total is 247 observations. The previous bests still lead.
+At that cutoff there were 247 official observations. All previous bests held.
 [Week 10 review](../results/week-10-review.md)
 
 ## Round 8 evaluation
