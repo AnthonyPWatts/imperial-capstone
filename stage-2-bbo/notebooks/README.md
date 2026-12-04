@@ -15,6 +15,17 @@ Weekly notebooks retain their data, assumptions, teaching steps and decisions.
 Both notebooks include their executed tables. To rerun them, select the
 Capstone environment. Their inputs are included in this repository.
 
+[Have we reached the global maximum?](round_10_global_peak_confidence.ipynb)
+estimates exact and near-maximum probabilities for all eight functions through
+Round 10. It compares a quadratic over the full portal grid with a Gaussian
+process over a set of challengers. The saved scorecard and chart can be read
+directly. Rerunning also requires the [official starter arrays](../data/README.md#source-data-and-recovery).
+
+[Which peaks have we found?](../side-quests/round-10-shape-study/round_10_shape_study.ipynb)
+tests the scorecard's shape assumptions against the official returns and pinned
+archives. It includes whole-domain bounds for fitted F1, F5 and F7 surfaces
+and neural forecasts tracked through 2,097,152 epochs.
+
 ## Week 10 reviews
 
 Start with the [eight weekly decision notebooks](../results/week-10-review.md#weekly-decision-notebooks).

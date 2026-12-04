@@ -1,0 +1,558 @@
+{
+  "round": 11,
+  "based_on_round": 10,
+  "status": "prepared_unsubmitted",
+  "round_10_source_commit": "f2085820c40efc244d3378e0a7353862a57b88aa",
+  "round_10_sha256": "309032dd47f80314fb6137b98dd0c7cc66fd0aae9595951831240906b70545b6",
+  "generator_sha256": "f46dd08efea35662bb20bb28980db59f91b29f561508f29784f1c5c83937091c",
+  "shape_study_sha256": "e9147624bfc3ab1e8d7a97dd76ba7e90bf27790f8a5daf29e9e75dd300055e0b",
+  "proposals": [
+    {
+      "function": 1,
+      "official_observations": 20,
+      "distinct_archive_coordinates": 96,
+      "incumbent_score": 1.999996825805623,
+      "metric": "predicted score",
+      "weights": {
+        "Two oscillating Gaussian sources": 1.0
+      },
+      "point": [
+        0.62854,
+        0.62854
+      ],
+      "component_values": {
+        "Two oscillating Gaussian sources": 1.9999999996760462
+      },
+      "weighted_value": 1.9999999996760462,
+      "portal_input": "0.628540-0.628540",
+      "nearest_official_distance": 2.5455844122662664e-05,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 37,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.628558,
+            0.628558
+          ],
+          "component_values": {
+            "Two oscillating Gaussian sources": 1.9999968258054874
+          },
+          "weighted_value": 1.9999968258054874
+        }
+      },
+      "outside_patch_upper": 1.9999999199998675,
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 9.103828801926284e-15,
+        "previous_best_as_forecast_mae": 1.9971650185232852,
+        "component_mae": {
+          "Two oscillating Gaussian sources": 9.103828801926284e-15
+        }
+      }
+    },
+    {
+      "function": 2,
+      "official_observations": 20,
+      "distinct_archive_coordinates": 114,
+      "incumbent_score": 0.7556301923046136,
+      "metric": "probability next return exceeds official record",
+      "weights": {
+        "x1 raw GP": 0.5,
+        "additive raw GP": 0.4,
+        "joint raw GP": 0.1
+      },
+      "point": [
+        0.5,
+        0.5
+      ],
+      "component_values": {
+        "x1 raw GP": 0.3287481068197069,
+        "additive raw GP": 0.3568027944859567,
+        "joint raw GP": 0.4267988892147865
+      },
+      "weighted_value": 0.3497750601257148,
+      "portal_input": "0.500000-0.500000",
+      "nearest_official_distance": 0.0,
+      "official_matching_rounds": [
+        10
+      ],
+      "archived_matching_rows": 8,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.5,
+            0.5
+          ],
+          "component_values": {
+            "x1 raw GP": 0.3287481068197069,
+            "additive raw GP": 0.3568027944859567,
+            "joint raw GP": 0.4267988892147865
+          },
+          "weighted_value": 0.3497750601257148
+        },
+        "Best GP-mixture challenger": {
+          "point": [
+            0.49475,
+            0.391541
+          ],
+          "component_values": {
+            "x1 raw GP": 0.3820400523155498,
+            "additive raw GP": 0.5642449215888643,
+            "joint raw GP": 0.16813592666694194
+          },
+          "weighted_value": 0.4335315874600148
+        }
+      },
+      "record_probability": 0.7832583533752383,
+      "pooled_repeats": 8,
+      "repeats_above_record": 8,
+      "gp_prior_count": 4,
+      "predictive_q10_median_q90": [
+        0.6719659908874007,
+        0.7821638428630846,
+        0.9152508506892862
+      ],
+      "calibration": {
+        "x1 raw GP": {
+          "length": 0.07,
+          "relative_noise": 0.3
+        },
+        "additive raw GP": {
+          "length": 0.07,
+          "relative_noise": 0.3
+        },
+        "joint raw GP": {
+          "length": 0.07,
+          "relative_noise": 0.3
+        }
+      },
+      "alternative_record_probabilities": {
+        "Official incumbent": 0.7832583533752383,
+        "Best GP-mixture challenger": 0.4335315874600148
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "threshold": 0.7230575455749746,
+        "records_above": 1,
+        "gp_probabilities": [
+          0.06591604841931795,
+          0.12688296567757673,
+          0.18727769814060413,
+          0.4774776207039821
+        ],
+        "gp_brier_score": 0.08213669637609244
+      }
+    },
+    {
+      "function": 3,
+      "official_observations": 25,
+      "distinct_archive_coordinates": 125,
+      "incumbent_score": -0.004952000821836788,
+      "metric": "probability next return exceeds official record",
+      "weights": {
+        "additive raw GP": 0.5,
+        "additive negative square GP": 0.4,
+        "joint negative square GP": 0.1
+      },
+      "point": [
+        0.52086,
+        0.629486,
+        0.471253
+      ],
+      "component_values": {
+        "additive raw GP": 0.6567415116262257,
+        "additive negative square GP": 0.8659562939183054,
+        "joint negative square GP": 0.8897469438822496
+      },
+      "weighted_value": 0.7637279677686601,
+      "portal_input": "0.520860-0.629486-0.471253",
+      "nearest_official_distance": 0.02884672953733228,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.52,
+            0.61,
+            0.45
+          ],
+          "component_values": {
+            "additive raw GP": 0.5507667532300125,
+            "additive negative square GP": 0.6774494598768085,
+            "joint negative square GP": 0.6729749288543699
+          },
+          "weighted_value": 0.6136606534511666
+        },
+        "Best GP-mixture challenger": {
+          "point": [
+            0.52086,
+            0.629486,
+            0.471253
+          ],
+          "component_values": {
+            "additive raw GP": 0.6567415116262257,
+            "additive negative square GP": 0.8659562939183054,
+            "joint negative square GP": 0.8897469438822496
+          },
+          "weighted_value": 0.7637279677686601
+        }
+      },
+      "record_probability": 0.7637279677686601,
+      "pooled_repeats": 0,
+      "repeats_above_record": 0,
+      "gp_prior_count": 4,
+      "predictive_q10_median_q90": [
+        -0.011605545944816456,
+        -0.001878989347245852,
+        0.013730359551552277
+      ],
+      "calibration": {
+        "additive raw GP": {
+          "length": 0.18,
+          "relative_noise": 0.1
+        },
+        "additive negative square GP": {
+          "length": 0.18,
+          "relative_noise": 0.1
+        },
+        "joint negative square GP": {
+          "length": 0.4,
+          "relative_noise": 0.1
+        }
+      },
+      "alternative_record_probabilities": {
+        "Official incumbent": 0.6136606534511666,
+        "Best GP-mixture challenger": 0.7637279677686601
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "threshold": -0.034835313350078584,
+        "records_above": 3,
+        "gp_probabilities": [
+          0.0071622518087610994,
+          0.9945078744443465,
+          0.9904846844459794,
+          0.99277189713214
+        ],
+        "gp_brier_score": 5.6061998813029224e-05
+      }
+    },
+    {
+      "function": 4,
+      "official_observations": 40,
+      "distinct_archive_coordinates": 137,
+      "incumbent_score": 0.6660895989337701,
+      "metric": "predicted score",
+      "weights": {
+        "Pooled radial and axis waves": 0.65,
+        "Official axis waves": 0.25,
+        "Pooled Mat\u00e9rn GP": 0.1
+      },
+      "point": [
+        0.39128,
+        0.392192,
+        0.38723,
+        0.391775
+      ],
+      "component_values": {
+        "Pooled radial and axis waves": 1.3358253067978723,
+        "Official axis waves": 0.6150981506481248,
+        "Pooled Mat\u00e9rn GP": 0.26331436540932884
+      },
+      "weighted_value": 1.048392423621581,
+      "portal_input": "0.391280-0.392192-0.387230-0.391775",
+      "nearest_official_distance": 0.043033466348877836,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.419096,
+            0.40606,
+            0.3642,
+            0.426466
+          ],
+          "component_values": {
+            "Pooled radial and axis waves": 0.49047037212081435,
+            "Official axis waves": 0.48350056678817666,
+            "Pooled Mat\u00e9rn GP": 0.6496574585617854
+          },
+          "weighted_value": 0.504646629431752
+        },
+        "Round 10 slice quarter-point": {
+          "point": [
+            0.419096,
+            0.40606,
+            0.397691,
+            0.426466
+          ],
+          "component_values": {
+            "Pooled radial and axis waves": 0.5376914277569895,
+            "Official axis waves": 0.7766020161818972,
+            "Pooled Mat\u00e9rn GP": 0.598973255445447
+          },
+          "weighted_value": 0.6035472576320622
+        }
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 0.07285762689388428,
+        "previous_best_as_forecast_mae": 0.06639591719380622,
+        "component_mae": {
+          "Pooled radial and axis waves": 0.053448323324621905,
+          "Official axis waves": 0.19762951608075685,
+          "Pooled Mat\u00e9rn GP": 0.08933040352898969
+        }
+      }
+    },
+    {
+      "function": 5,
+      "official_observations": 30,
+      "distinct_archive_coordinates": 117,
+      "incumbent_score": 8662.405001248297,
+      "metric": "predicted score",
+      "weights": {
+        "Four squared power sums": 1.0
+      },
+      "point": [
+        0.999353,
+        0.999353,
+        0.999353,
+        0.999353
+      ],
+      "component_values": {
+        "Four squared power sums": 8612.461146109275
+      },
+      "weighted_value": 8612.461146109275,
+      "portal_input": "0.999353-0.999353-0.999353-0.999353",
+      "nearest_official_distance": 0.0012919999999998488,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.999999,
+            0.999999,
+            0.999999,
+            0.999999
+          ],
+          "component_values": {
+            "Four squared power sums": 8662.405001248297
+          },
+          "weighted_value": 8662.405001248297
+        }
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 2.9558577807620168e-12,
+        "previous_best_as_forecast_mae": 527.3619967363311,
+        "component_mae": {
+          "Four squared power sums": 2.9558577807620168e-12
+        }
+      }
+    },
+    {
+      "function": 6,
+      "official_observations": 30,
+      "distinct_archive_coordinates": 133,
+      "incumbent_score": 0.03157870594324545,
+      "metric": "predicted score",
+      "weights": {
+        "Pooled symmetric pyramid": 0.65,
+        "Official symmetric pyramid": 0.2,
+        "Pooled asymmetric pyramid": 0.15
+      },
+      "point": [
+        0.418414,
+        0.366033,
+        0.650506,
+        0.764372,
+        0.094493
+      ],
+      "component_values": {
+        "Pooled symmetric pyramid": 0.005466350736881731,
+        "Official symmetric pyramid": -0.005843060614650675,
+        "Pooled asymmetric pyramid": -0.0072729334927952305
+      },
+      "weighted_value": 0.0012935758321237056,
+      "portal_input": "0.418414-0.366033-0.650506-0.764372-0.094493",
+      "nearest_official_distance": 0.016295951092219194,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.415446,
+            0.370229,
+            0.652604,
+            0.763869,
+            0.109806
+          ],
+          "component_values": {
+            "Pooled symmetric pyramid": -0.019553171663013957,
+            "Official symmetric pyramid": -0.00016481991925698658,
+            "Pooled asymmetric pyramid": -0.0222963068862847
+          },
+          "weighted_value": -0.016086971597753172
+        }
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 0.05377443224961104,
+        "previous_best_as_forecast_mae": 0.16511468900911697,
+        "component_mae": {
+          "Pooled symmetric pyramid": 0.049264699549404684,
+          "Official symmetric pyramid": 0.06317904805385718,
+          "Pooled asymmetric pyramid": 0.060777119544843744
+        }
+      }
+    },
+    {
+      "function": 7,
+      "official_observations": 40,
+      "distinct_archive_coordinates": 143,
+      "incumbent_score": 3.313639808687315,
+      "metric": "predicted score",
+      "weights": {
+        "Sign-reversed Hartmann-6": 1.0
+      },
+      "point": [
+        0.201689,
+        0.150011,
+        0.476874,
+        0.275332,
+        0.311652,
+        0.657301
+      ],
+      "component_values": {
+        "Sign-reversed Hartmann-6": 3.3223680113931553
+      },
+      "weighted_value": 3.3223680113931553,
+      "portal_input": "0.201689-0.150011-0.476874-0.275332-0.311652-0.657301",
+      "nearest_official_distance": 0.029903152526113388,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.216539,
+            0.15759,
+            0.452435,
+            0.276118,
+            0.307725,
+            0.659013
+          ],
+          "component_values": {
+            "Sign-reversed Hartmann-6": 3.3136398086873142
+          },
+          "weighted_value": 3.3136398086873142
+        },
+        "Earlier four-source proposal": {
+          "point": [
+            0.201222,
+            0.150353,
+            0.47781,
+            0.27524,
+            0.311726,
+            0.657232
+          ],
+          "component_values": {
+            "Sign-reversed Hartmann-6": 3.322356465374949
+          },
+          "weighted_value": 3.322356465374949
+        },
+        "Competing remote peak": {
+          "point": [
+            0.403866,
+            0.920528,
+            0.563117,
+            0.584896,
+            0.537393,
+            0.024486
+          ],
+          "component_values": {
+            "Sign-reversed Hartmann-6": 3.0836757656382807
+          },
+          "weighted_value": 3.0836757656382807
+        }
+      },
+      "formula_check": {
+        "starters": {
+          "count": 30,
+          "identical": 30,
+          "max_abs_error": 0.0,
+          "mean_abs_error": 0.0
+        },
+        "weekly": {
+          "count": 10,
+          "identical": 5,
+          "max_abs_error": 8.881784197001252e-16,
+          "mean_abs_error": 2.6645352591003756e-16
+        }
+      },
+      "formula_reference": "https://scikit-optimize.readthedocs.io/en/stable/_modules/skopt/benchmarks.html#hart6",
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 5.551115123125783e-16,
+        "previous_best_as_forecast_mae": 0.31764856929630136,
+        "component_mae": {
+          "Sign-reversed Hartmann-6": 5.551115123125783e-16
+        }
+      }
+    },
+    {
+      "function": 8,
+      "official_observations": 50,
+      "distinct_archive_coordinates": 148,
+      "incumbent_score": 10.0,
+      "metric": "predicted score",
+      "weights": {
+        "Separable quadratic": 1.0
+      },
+      "point": [
+        0.1,
+        0.15,
+        0.158868,
+        0.15,
+        0.8,
+        0.5,
+        0.2,
+        0.441886
+      ],
+      "component_values": {
+        "Separable quadratic": 9.9949999120284
+      },
+      "weighted_value": 9.9949999120284,
+      "portal_input": "0.100000-0.150000-0.158868-0.150000-0.800000-0.500000-0.200000-0.441886",
+      "nearest_official_distance": 0.16072771515827627,
+      "official_matching_rounds": [],
+      "archived_matching_rows": 0,
+      "alternatives": {
+        "Official incumbent": {
+          "point": [
+            0.1,
+            0.15,
+            0.13,
+            0.15,
+            0.8,
+            0.5,
+            0.2,
+            0.6
+          ],
+          "component_values": {
+            "Separable quadratic": 9.999999999999998
+          },
+          "weighted_value": 9.999999999999998
+        }
+      },
+      "round_6_replay": {
+        "returns": 4,
+        "weighted_mae": 8.881784197001252e-16,
+        "previous_best_as_forecast_mae": 0.14313584620762487,
+        "component_mae": {
+          "Separable quadratic": 8.881784197001252e-16
+        }
+      }
+    }
+  ]
+}

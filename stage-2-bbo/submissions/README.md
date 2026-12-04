@@ -14,6 +14,11 @@ submission and peer-comment completion are not yet confirmed in the project reco
 
 ## Copy-and-paste portal inputs
 
+**Week 11 prepared on 3 December 2026, awaiting submission.** The eight proposed
+inputs use the Round 10 shape study. F2 repeats the centre to seek a higher noisy
+return. F5 and F8 test the shapes close to their previously measured peaks.
+[Portal inputs](Week_11/submissions.txt) · [Decision record](Week_11/README.md)
+
 **Round 10 evaluated on 30 November 2026.** All eight returned inputs matched
 the batch submitted on 28 November. Three queries remain per function.
 [Official results](round-10-results.json) ·
