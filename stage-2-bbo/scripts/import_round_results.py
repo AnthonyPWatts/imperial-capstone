@@ -94,6 +94,13 @@ def import_round(stage, round_number):
         if len(lines) != 8:
             raise ValueError("Expected eight portal input lines in function order.")
         proposed = {number: {"portal_input": line} for number, line in enumerate(lines, 1)}
+    # A reviewed submission may differ from the frozen proposal.
+    confirmed_path = stage / "submissions" / f"Week_{round_number:02d}" / "confirmed-inputs.txt"
+    expected = [proposed[n]["portal_input"] for n in range(1, 9)]
+    if confirmed_path.exists():
+        expected = confirmed_path.read_text(encoding="utf-8").splitlines()
+        if len(expected) != 8:
+            raise ValueError("Expected eight confirmed inputs in function order.")
     prepared, results, source_hashes = [], [], {}
     # Validate every function before writing any derived dataset.
     for function, dimensions in enumerate(DIMENSIONS, 1):
@@ -114,11 +121,11 @@ def import_round(stage, round_number):
             before = float(y.max())
             if number == round_number:
                 portal = "-".join(f"{coordinate:.6f}" for coordinate in point)
-                if portal != proposed[function]["portal_input"]:
-                    raise ValueError(f"Function {function} return does not match its proposal.")
+                if portal != expected[function - 1]:
+                    raise ValueError(f"Function {function} return does not match the recorded input.")
             x, y = np.vstack([x, point]), np.append(y, value)
         results.append({"function": function, "point": point.tolist(), "portal_input": portal,
-                        "output": float(value), "matches_proposal": True,
+                        "output": float(value), "matches_proposal": portal == proposed[function]["portal_input"],
                         "repeated_input": duplicate, "initial_observations": initial_count,
                         "observations": len(x), "best_before": before,
                         "best_after": float(y.max()), "improved_incumbent": bool(value > before)})
@@ -140,6 +147,9 @@ def import_round(stage, round_number):
               "proposals_source": proposals_path.relative_to(stage).as_posix(),
               "proposals_sha256": sha256(proposals_path), "source_sha256": source_hashes,
               "results": results}
+    if confirmed_path.exists():
+        record["confirmed_inputs_source"] = confirmed_path.relative_to(stage).as_posix()
+        record["confirmed_inputs_sha256"] = sha256(confirmed_path)
     for function, x, y, text in prepared:
         destination = stage / "data" / "accumulated" / f"function_{function}"
         destination.mkdir(parents=True, exist_ok=True)

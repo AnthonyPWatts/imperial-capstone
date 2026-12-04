@@ -1,10 +1,11 @@
 # Results and progress
 
 [The introduction](../README.md) explains the experiment in plain language.
-The [round 10 record](../submissions/round-10-results.json) contains the latest
-returns. The [observation notebook](../notebooks/round_10_observations.ipynb)
-shows which functions improved, and the [forecast review](../notebooks/round_10_forecast_review.ipynb)
-compares each score with the prediction saved before submission.
+The [round 11 record](../submissions/round-11-results.json) contains the eight
+returns received on 4 December. The [observation notebook](../notebooks/round_11_observations.ipynb)
+shows the three new bests. The [forecast review](../notebooks/round_11_forecast_review.ipynb)
+checks the score predictions and the [cohort comparison](../notebooks/round_11_cohort_comparison.ipynb)
+compares bests at the available publication cutoffs.
 
 This page records measured outcomes through round 6, received on **2 November
 2026 at 07:28 GMT** and ingested on 5 November. All eight Week 6 inputs match

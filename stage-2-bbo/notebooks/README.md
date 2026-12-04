@@ -7,6 +7,14 @@ Use [`Shared/`](Shared/README.md) for helpers reused by several functions and
 weeks. The shared-helper guide lists the modelling and plotting modules.
 Weekly notebooks retain their data, assumptions, teaching steps and decisions.
 
+## Round 11 return
+
+- [Official observations](round_11_observations.ipynb) reconciles all eight evaluated inputs with the prepared batch and shows the change in each record.
+- [Forecast review](round_11_forecast_review.ipynb) compares each return with the forecast at that input, including the earlier F7 candidate.
+- [Published cohort standings](round_11_cohort_comparison.ipynb) compares weekly bests and repeats the comparison at each peer’s last available round.
+
+All three notebooks include their executed outputs. The cohort notebook uses the [4 December local snapshot](../data/README.md#published-cohort-comparison-on-4-december-2026).
+
 ## Round 10 return
 
 - [Official observations](round_10_observations.ipynb) compares each of the eight returns with its previous best.

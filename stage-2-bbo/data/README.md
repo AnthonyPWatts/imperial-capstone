@@ -7,7 +7,7 @@ The [Module 14 overview](../README.md) and strategy reflection use the fixed
 through round 2**, with 12, 12, 17, 32, 22, 22, 32 and 42 rows for Functions 1–8.
 The submitted Week 3 queries were selected from that evidence.
 
-The accumulated data include the tenth-query return. Week 5–10 snapshots
+The accumulated data include the eleventh-query return. Week 5–10 snapshots
 contain returns through rounds 4–9 respectively. Use the Week 3 snapshots
 to reproduce the Module 14 decisions.
 
@@ -49,7 +49,42 @@ The local `import-verification-2026-09-24.json` records file hashes and checks.
 See the [intake notes](../docs/module-12-intake.md) for the official data link and
 submission rules. Do not add the supplied arrays to the repository.
 
-## Current accumulated observations through round 10
+## Current accumulated observations through round 11
+
+The 4 December 2026 email at 12:11 GMT adds one measurement per function.
+Both cumulative attachments agree with the ten preceding rounds. Seven
+points match the primary proposals. F7 matches the earlier candidate recorded
+in the frozen forecast file. The local arrays and CSVs now contain 21, 21,
+26, 41, 31, 31, 41 and 51 observations, totalling **263**.
+[Round 11 results and source hashes](../submissions/round-11-results.json) ·
+[Evaluated inputs](../submissions/Week_11/confirmed-inputs.txt)
+
+To rebuild from the authorised starter arrays and local source folders
+`rounds/round-01/` through `rounds/round-11/`, run from the Capstone root.
+
+~~~powershell
+.\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 11
+~~~
+
+## Published cohort comparison on 4 December 2026
+
+The [standings notebook](../notebooks/round_11_cohort_comparison.ipynb) uses
+`cohort/2026-12-04/standings-audit.json`. Of 25 previously identified
+repositories, 18 had unchanged branches, three had updates, two were empty
+and two were inaccessible. Six entrants had usable returns spanning rounds
+2–8 at their latest publication. There are 272 distinct entrant–function–round
+records. Each entrant gets credit for their own result when several entrants
+evaluated the same point. Unscored proposals and out-of-domain inputs are excluded.
+
+The local snapshot contains the branch checks, pinned source blobs and a
+rebuild script that combines the November audits with the updated histories.
+Restore that snapshot to rerun the cohort notebook. The official notebooks
+read the result records and frozen predictions in Git. The updated histories are available from the following repositories.
+[query history](https://github.com/mkamar17/bbocapstone/blob/100983f6351c7fbbe8a551f4b823a755accdcb5e/project/stage-two/query_history.py) ·
+[weekly submissions](https://github.com/Avi-techAI/capstone_project/blob/68635e4813433cae117405d1a2d8f42ee4077ca1/black_box_optimisation/data/submissions.json) ·
+[function histories](https://github.com/arwelbrown/black-box-capstone/tree/09a6265b93a6828c55214ce17f4a276bf660fb10/history).
+
+## Previous accumulated observations through round 10
 
 The return received on **30 November 2026 at 09:11 GMT** adds one measurement
 per function. The cumulative attachments agree with rounds 1–9 and all eight
@@ -57,14 +92,6 @@ new inputs match the confirmed Week 10 submission. The 255 official rows in
 `accumulated/` comprise **20, 20, 25, 40, 30, 30, 40 and 50** observations for
 Functions 1–8. The [round 10 record](../submissions/round-10-results.json)
 contains the full-precision scores and source hashes.
-
-With the original attachments and source metadata in `rounds/round-01/`
-through `rounds/round-10/` and the starter arrays in place, rebuild the
-current CSVs and arrays from the Capstone root.
-
-~~~powershell
-.\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 10
-~~~
 
 ## Previous accumulated observations through round 9
 

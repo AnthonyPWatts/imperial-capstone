@@ -1,6 +1,20 @@
-# Week 11 proposed inputs
+# Week 11 submitted inputs and results
 
-**Prepared on 3 December 2026, awaiting submission.** Round 10 supplies 255 official observations. Three queries per function remain, including this batch. The eight lines in the input file follow portal order. F2 deliberately repeats an official input. The other seven are new to the official series. F1 has been evaluated independently in the archive. [Portal inputs](submissions.txt) · [Frozen forecasts and component weights](proposals.json) · [Round 10 shape study](../../side-quests/round-10-shape-study/round_10_shape_study.ipynb)
+**Evaluation confirmed on 4 December 2026 at 12:11 GMT.** The return confirms
+seven primary proposals. For F7, I intended to submit the peak identified by
+Hartmann-6, but forgot to replace the earlier input in the portal. The point
+I submitted came from the four-source model fitted to the 2024 archive.
+The portal evaluated `0.201222-0.150353-0.477810-0.275240-0.311726-0.657232` and returned
+**3.322356465374949**, exactly the Hartmann-6 score saved for that alternative.
+The revised point in the proposal table has a modelled advantage of 0.000011546018.
+The submission time is unknown. F1, F2 and F7 set new bests, taking the
+official series to 263 observations with two queries per function remaining.
+[Eight evaluated inputs](confirmed-inputs.txt) · [Official scores](../round-11-results.json) ·
+[Forecast review](../../notebooks/round_11_forecast_review.ipynb)
+
+## Proposal frozen on 3 December 2026
+
+Round 10 supplies 255 official observations. Three queries per function remain, including this batch. The eight lines in the input file follow portal order. F2 deliberately repeats an official input. The other seven are new to the official series. F1 has been evaluated independently in the archive. [Prepared inputs](submissions.txt) · [Frozen forecasts and component weights](proposals.json) · [Round 10 shape study](../../side-quests/round-10-shape-study/round_10_shape_study.ipynb)
 
 ## Where the next query goes
 

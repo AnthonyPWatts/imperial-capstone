@@ -167,6 +167,23 @@ class RoundResultsTests(unittest.TestCase):
             import_round(self.stage, 2)
         self.assertFalse((self.stage / "data/accumulated").exists())
 
+    def test_confirmed_batch_preserves_proposal_disagreement_and_checks_all_inputs(self):
+        self.prepare_second_round()
+        folder = self.stage / "submissions/Week_02"
+        proposal = folder / "submissions.txt"
+        submitted = proposal.read_text()
+        confirmed = folder / "confirmed-inputs.txt"
+        proposal.write_text(submitted.replace("0.250000", "0.350000", 1))
+        confirmed.write_text(submitted.replace("0.250000", "0.450000", 1))
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            import_round(self.stage, 2)
+        self.assertFalse((self.stage / "data/accumulated").exists())
+        confirmed.write_text(submitted)
+        record = import_round(self.stage, 2)
+        self.assertEqual([r["function"] for r in record["results"] if not r["matches_proposal"]], [1])
+        self.assertEqual(record["confirmed_inputs_source"], "submissions/Week_02/confirmed-inputs.txt")
+        self.assertEqual(record["proposals_source"], "submissions/Week_02/submissions.txt")
+
 
 if __name__ == "__main__":
     unittest.main()

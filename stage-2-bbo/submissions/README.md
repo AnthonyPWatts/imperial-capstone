@@ -14,10 +14,10 @@ submission and peer-comment completion are not yet confirmed in the project reco
 
 ## Copy-and-paste portal inputs
 
-**Week 11 prepared on 3 December 2026, awaiting submission.** The eight proposed
-inputs use the Round 10 shape study. F2 repeats the centre to seek a higher noisy
-return. F5 and F8 test the shapes close to their previously measured peaks.
-[Portal inputs](Week_11/submissions.txt) · [Decision record](Week_11/README.md)
+**Week 11 evaluated on 4 December 2026.** Seven inputs matched the prepared batch.
+The F7 return identifies the earlier four-source candidate. Two queries remain per function.
+[Evaluated inputs](Week_11/confirmed-inputs.txt) · [Frozen proposal](Week_11/submissions.txt) ·
+[Decision and result](Week_11/README.md) · [Official scores](round-11-results.json)
 
 **Round 10 evaluated on 30 November 2026.** All eight returned inputs matched
 the batch submitted on 28 November. Three queries remain per function.
@@ -92,7 +92,13 @@ submission timestamp was not supplied. Eight future queries remain per function.
 The
 [proposal record](Week_05/proposals.json) preserves evidence and source hashes.
 
-## Latest evaluation through round 10
+## Round 11 evaluation
+
+The [round 11 record](round-11-results.json) confirms **263 observations**.
+F1, F2 and F7 improved. The [forecast review](../notebooks/round_11_forecast_review.ipynb)
+scores the evaluated F7 alternative against the frozen Hartmann-6 prediction.
+
+## Round 10 evaluation
 
 The [round 10 record](round-10-results.json) brings the official total to
 255 observations. Functions 1, 2, 6, 7 and 8 improved their previous bests.

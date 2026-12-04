@@ -17,15 +17,15 @@
     "startedLabel": "29 July 2026"
   },
   "stage2": {
-    "state": "Round 10 evaluated",
+    "state": "Round 11 evaluated",
     "title": "Black-box optimisation",
     "summary": "Keep the assessed eight-function investigation reproducible as observations are released.",
-    "availability": "255 confirmed observations through round 10",
-    "dates": "Results received 30 November 2026. Three queries remain per function",
-    "submissionConfirmedOn": "2026-11-28",
-    "latestSubmittedWeek": 10,
-    "latestConfirmedFeedbackRound": 10,
-    "remainingQueriesPerFunction": 3,
+    "availability": "263 confirmed observations through round 11",
+    "dates": "Results received 4 December 2026. Two queries remain per function",
+    "submissionConfirmedOn": "2026-12-04",
+    "latestSubmittedWeek": 11,
+    "latestConfirmedFeedbackRound": 11,
+    "remainingQueriesPerFunction": 2,
     "resultsStatus": "confirmed"
   },
   "features": {

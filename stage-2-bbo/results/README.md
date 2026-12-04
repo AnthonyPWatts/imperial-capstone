@@ -1,5 +1,14 @@
 # Results
 
+**Round 11 evaluated on 4 December 2026.** There are **263 official observations**
+and two queries left per function. F1, F2 and F7 set new personal bests.
+The portal evaluated the earlier F7 candidate. Hartmann-6 predicted its score
+of 3.322356465 to the precision returned.
+[Observations](../notebooks/round_11_observations.ipynb) ·
+[Forecast review](../notebooks/round_11_forecast_review.ipynb) ·
+[Cohort comparison](../notebooks/round_11_cohort_comparison.ipynb) ·
+[Confirmed inputs and results](../submissions/Week_11/README.md)
+
 **Round 10 evaluated on 30 November 2026.** All eight inputs matched the
 submitted batch. Five functions set new bests and the official total reached
 **255 observations**. Three queries remain per function.
