@@ -61,6 +61,10 @@ places, I kept that observation out of training too. The comparison used mean
 absolute error on F1’s signed-log scale and root mean square error in each other
 function’s raw units. Compare models within a function. [Held-out evaluation](../results/week-10-review.md#pooled-validation-and-tabular-transformer-experiment)
 
+In round eight the F2 GP forecast 0.738 with a predictive standard deviation of
+0.038. The portal returned 0.532, about 5.4 standard deviations below the forecast.
+[Recorded F2 forecast and return](../results/week-09-review.md)
+
 ## Assumptions and limitations
 
 A smooth GP can overlook a narrow peak. Published results can also overrepresent
@@ -85,6 +89,9 @@ tell us nothing about how costs or errors would fall across groups of people. Fo
 real process, I would agree safe limits with the people bearing the cost and check who
 would carry the risk of each proposed trial.
 
-The [observation notebook](../notebooks/round_10_observations.ipynb) checks which
-points the portal evaluated. The [reproduction guide](reproducing-the-analyses.md#week-10-reviews)
-gives the data snapshots, environment and commands for rerunning the comparisons.
+The detail I’d add as more results arrive is a count for each function of how often
+the score landed more than two predicted standard deviations from the GP forecast.
+That would put the F2 miss in context. The weekly notebooks already record the settings
+and alternatives. The [observation notebook](../notebooks/round_10_observations.ipynb)
+checks which points the portal evaluated, and the [reproduction guide](reproducing-the-analyses.md#week-10-reviews)
+gives the data snapshots, environment and commands to rerun the comparisons.

@@ -60,9 +60,10 @@ signed-log scale to display very small positive and negative values. The CSV kee
 original scores. To reproduce this edition, select `source_round <= 10` in each file.
 
 Use the history to replay a decision, fit a model for one function or track its best
-observed score. Later queries cluster around promising locations. F8, for example, has
-only 50 observations in eight dimensions. These data give little evidence about the
-rest of that space. Combining raw scores across functions would also be misleading.
+observed score. On F5, none of the 20 starter points had a coordinate at either portal
+limit (`0` or `0.999999`). All ten of my queries did, so they added evidence about
+the boundary and left the interior to the starter points. Combining raw scores across
+functions would also be misleading.
 
 ## Distribution and maintenance
 
