@@ -32,12 +32,11 @@ The diagrams use illustrative points; the chart uses the published result
 records. The [reproduction guide](reproducing-the-analyses.md#documentation-figures)
 describes the command and outputs.
 
-## Final-deliverable templates
+## Capstone deliverables
 
-The [datasheet](datasheet.md), [model card](model-card.md) and
-[non-technical summary](non-technical-summary.md) are unfinished templates.
-Their bracketed prompts are not completed project findings. Replace these
-prompts with evidence from the completed project before final submission.
+The [datasheet](datasheet.md) and [model card](model-card.md) document the
+Module 21 round-ten snapshot. The [non-technical summary](non-technical-summary.md)
+remains a template for the final submission.
 
 The final repository will also need an account of the approach across all
 eight functions, final progress plots and best observed inputs/outputs,

@@ -15,6 +15,10 @@ of 3.322356465 to the precision returned.
 [Confirmed inputs and results](stage-2-bbo/submissions/Week_11/README.md)
 The dated Module 14 summary below remains a separate historical snapshot.
 
+For the Module 21 round-ten snapshot, see the [query history datasheet](stage-2-bbo/docs/datasheet.md)
+and the [optimisation model card](stage-2-bbo/docs/model-card.md). They document
+the observations, decisions and measured results for each of the eight functions.
+
 ## Project status at the Module 14 close
 
 Stage 1 result snapshot: **5 September 2026**. Stage 2 reporting cutoff:
