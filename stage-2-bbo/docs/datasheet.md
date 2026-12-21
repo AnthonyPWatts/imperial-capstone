@@ -1,6 +1,10 @@
 # Datasheet for the eight black-box optimisation functions
 
-**Round-ten edition · 24 September to 30 November 2026**
+**Updated 21 December 2026 · 271 observations through Round 12**
+
+The [final eight inputs](../submissions/Week_13/submissions.txt) were
+[submitted on 21 December](../submissions/Week_13/submission-confirmation.json).
+Their scores are pending. The last measurements arrived on 14 December.
 
 ## Motivation
 
@@ -9,21 +13,27 @@ One row records the score the course portal returned for a particular input, or 
 measurement supplied at the start. Higher scores are better, including on functions
 with negative values. Each function has its own coordinates and score scale.
 
+The Imperial College London programme supplied the initial data and the portal
+evaluations. I assembled the history from these two sources. I could not verify who
+created the original data or how the work was funded.
+
 ## Composition
 
-The course supplied 175 starter observations. Ten rounds added one evaluation per
-function per round, bringing the total to 255.
+The 175 starter observations and 96 returned queries cover **270 distinct
+function–input pairs**. F2 accounts for the difference. The same input pair
+produced two scores, and both observations matter when estimating variability.
 
-| Function | Coordinates | Starter rows | Returned queries | Official rows through round 10 |
-| --- | ---: | ---: | ---: | ---: |
-| F1 | 2 | 10 | 10 | 20 |
-| F2 | 2 | 10 | 10 | 20 |
-| F3 | 3 | 15 | 10 | 25 |
-| F4 | 4 | 30 | 10 | 40 |
-| F5 | 4 | 20 | 10 | 30 |
-| F6 | 5 | 20 | 10 | 30 |
-| F7 | 6 | 30 | 10 | 40 |
-| F8 | 8 | 40 | 10 | 50 |
+| Function | Coordinates | Starter rows | Returned queries | Official rows | Distinct inputs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| F1 | 2 | 10 | 12 | 22 | 22 |
+| F2 | 2 | 10 | 12 | 22 | 21 |
+| F3 | 3 | 15 | 12 | 27 | 27 |
+| F4 | 4 | 30 | 12 | 42 | 42 |
+| F5 | 4 | 20 | 12 | 32 | 32 |
+| F6 | 5 | 20 | 12 | 32 | 32 |
+| F7 | 6 | 30 | 12 | 42 | 42 |
+| F8 | 8 | 40 | 12 | 52 | 52 |
+| **Total** | | **175** | **96** | **271** | **270** |
 
 For example, F2’s CSV row `round-10,10,0.5,0.5,0.7556301923046136` gives the
 observation ID, round, two input coordinates and returned score, in that order.
@@ -37,43 +47,66 @@ and one scalar output per row. [File layout and field definitions](../data/READM
 I loaded the course arrays on 24 September. The files give the starting locations and
 scores but do not say how those locations were chosen. I selected later inputs
 adaptively, first filling gaps or following promising scores, then testing more
-specific ideas. The portal accepted coordinates to six decimal places. All eight
-round-ten inputs matched the batch confirmed on 28 November when the scores came
-back on 30 November. [Decision and submission record](../submissions/Week_10/README.md)
+specific ideas. The portal accepted coordinates to six decimal places. The results
+email establishes which inputs the portal evaluated. In [Round 11](../submissions/Week_11/README.md),
+F7 used an earlier candidate. The other seven inputs matched the proposals.
+In [Round 12](../submissions/round-12-results.json), all eight matched the reviewed batch.
 
-The course’s GitHub profile-sharing discussion led me to results published by my
-classmates. I also found a public archive of inputs tried by the 2024 cohort and the
-scores those entrants received. Their first set of starting inputs and scores matched
-ours exactly. Their F2 results prompted me to try `(0.5, 0.5)` myself. The F2 row
-above records the score the portal returned for my submission. In a separate
-25 November comparison I used 243 published peer rows alongside the 247 official rows
-then available. I excluded six reported peer inputs because one coordinate was exactly
-1. [Peer data and exclusions](../data/README.md#full-cohort-refresh-on-25-november-2026)
-· [Archive provenance](../side-quests/historical-cohort-2024/README.md)
+### Advisory sources
 
-## Preprocessing and uses
+The course’s GitHub discussion led me to published peer histories. I also used
+a public 2024 archive whose first starter set matched ours. These sources influenced
+query selection. Only the starter data and my own portal returns count towards
+the performance figures in the [model card](model-card.md).
 
-The import preserves coordinate order, signs and full numerical precision, and counts
-overlapping feedback only once. All 80 query results are present. Every official value
-is finite and the inputs are distinct within each function. Some F1 analyses used a
-signed-log scale to display very small positive and negative values. The CSV keeps the
-original scores. To reproduce this edition, select `source_round <= 10` in each file.
+| Source for the final decision | Rows before coordinate checks | Locations after checks |
+| --- | ---: | ---: |
+| [Current cohort, 21 December](../data/README.md#current-cohort-refresh-on-21-december-2026) | 410 | 380 |
+| [2024 archive](../side-quests/historical-cohort-2024/README.md) | 874 | 779 |
 
-Use the history to replay a decision, fit a model for one function or track its best
-observed score. On F5, none of the 20 starter points had a coordinate at either portal
-limit (`0` or `0.999999`). All ten of my queries did, so they added evidence about
-the boundary and left the interior to the starter points. Combining raw scores across
-functions would also be misleading.
+The current-cohort audit excluded a 60-row history with unresolved discrepancies,
+leaving five contributors. The archive includes 185 additional starter rows.
+The location counts sum across functions within each source. The two sources
+can overlap, and individual models may use smaller local samples.
 
-## Distribution and maintenance
+## Preprocessing and checks
 
-I maintain the project copy. Decision records and results are available
-in this repository. The course supplies the restricted starter arrays and each learner’s
+I retained the original arrays and cumulative feedback locally. The import counts
+each round once even when later emails include it again. All 96 expected returns
+through Round 12 are present. The coordinates and scores are finite. The CSVs
+preserve the original values, including the signs of very small F1 scores shown
+on a signed-log scale in some plots. To reproduce this edition from a later
+export, select `source_round <= 12` for each function.
+
+For the [Week 13 analysis](../notebooks/Shared/week_13_review.py), I compared
+locations at six decimal places. I excluded matches to official inputs from each
+advisory fit and combined repeated locations within each external sample using
+the median score. I kept the individual external returns at overlapping inputs
+separately. For example, eight archived F2 centre scores informed the chance
+of a new record without also entering the Gaussian process fits.
+
+## Uses and sampling limits
+
+Use the history to replay a decision, fit a model for one function or track its
+best observed score. The later samples concentrate on promising regions. For
+example, none of F5’s 20 starter points touched a portal limit (`0` or `0.999999`).
+Eleven of my twelve queries did. The remaining query, in Round 11, set every
+coordinate to `0.999353`. The search concentrated on the upper corner and
+provides little evidence about prediction error elsewhere. Each function needs its own
+scale when comparing scores.
+
+## Distribution
+
+The numerical rows describe experiments and contain no participant identifiers.
+The source emails and the audit that identifies individual contributors stay local.
+This repository contains the decision records and results. The course supplies the restricted starter arrays and each learner’s
 feedback. Public peer repositories have their own reuse terms. Whether those scores
 may be reused for assessment remains unresolved in the project’s
 [data-use review](capstone-data-policy.md). [Course data access](module-12-intake.md)
 
-Report a suspected error in [repository issues](https://github.com/AnthonyPWatts/imperial-capstone/issues)
+## Maintenance
+
+I maintain the project copy. Report a suspected error in [repository issues](https://github.com/AnthonyPWatts/imperial-capstone/issues)
 with the function, round and observation ID. Dated [round records](../submissions/README.md)
 identify the evaluated inputs and source files. The Git history records corrections to
 this datasheet so readers can distinguish a corrected value from a new evaluation.

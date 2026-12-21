@@ -18,7 +18,7 @@ are excluded from the Module 14 decisions and reflection.
 | Guide | What it covers |
 | --- | --- |
 | [Methodology](methodology.md) | The objective, coverage and model-guided choices, validation, the taper and limitations |
-| [Results and progress](../results/progress.md) | Rolling measured progress, including returns after the Module 14 cutoff; use the [results index](../results/README.md#module-14-reporting-cutoff) for the module-end evidence |
+| [Results and progress](../results/progress.md) | Historical chart through Round 6. See the [model card](model-card.md#performance-by-function) for Round 12 and the [results index](../results/README.md) for weekly records |
 | [Reproducing the analyses](reproducing-the-analyses.md) | Environment setup, historical data snapshots, report commands and provenance |
 | [Notebook guide](../notebooks/README.md) | Individual analyses in the function/week folders |
 | [Submission log](../submissions/README.md) | Exact submitted inputs, confirmation and evaluation status |
@@ -34,8 +34,12 @@ describes the command and outputs.
 
 ## Capstone deliverables
 
-The [datasheet](datasheet.md) and [model card](model-card.md) document the
-Module 21 round-ten snapshot. The [non-technical summary](non-technical-summary.md)
+The [datasheet](datasheet.md) covers 271 observations through Round 12 and the
+two advisory samples. The [model card](model-card.md) compares measured performance
+across all eight functions and explains the final choices. The [Week 13 inputs](../submissions/Week_13/README.md)
+were submitted on 21 December 2026. Results are pending.
+
+The [non-technical summary](non-technical-summary.md)
 remains a template for the final submission.
 
 The final repository will also need an account of the approach across all

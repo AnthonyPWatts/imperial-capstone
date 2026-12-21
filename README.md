@@ -16,9 +16,10 @@ The **271 official observations** through Round 12 include new bests for F4, F6 
 
 The dated Module 14 summary below remains a separate historical snapshot.
 
-For the Module 21 round-ten snapshot, see the [query history datasheet](stage-2-bbo/docs/datasheet.md)
-and the [optimisation model card](stage-2-bbo/docs/model-card.md). They document
-the observations, decisions and measured results for each of the eight functions.
+The [query history datasheet](stage-2-bbo/docs/datasheet.md) explains how the
+official observations and published comparisons were used. The [optimisation
+model card](stage-2-bbo/docs/model-card.md) reports results through Round 12
+and explains the decisions behind the final submission.
 
 ## Project status at the Module 14 close
 
