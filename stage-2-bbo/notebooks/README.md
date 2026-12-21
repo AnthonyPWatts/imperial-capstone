@@ -7,6 +7,22 @@ Use [`Shared/`](Shared/README.md) for helpers reused by several functions and
 weeks. The shared-helper guide lists the modelling and plotting modules.
 Weekly notebooks retain their data, assumptions, teaching steps and decisions.
 
+## Week 13 notebook pairs and Round 12 return
+
+The [final query decisions](../submissions/Week_13/README.md) link the eight
+observation reviews and eight prediction notebooks. Each prediction notebook
+refits its models and checks its line against the proposed batch.
+
+- [Official observations](round_12_observations.ipynb) checks all eight inputs and the new records.
+- [Forecast review](round_12_forecast_review.ipynb) distinguishes the accepted queries from the first shortlist.
+- [Cohort comparison](round_12_cohort_comparison.ipynb) compares the three samples and matches reporting cut-offs.
+
+## Week 12 notebook pairs
+
+The [reviewed choices and notebook index](../submissions/Week_12/initial-proposal.md)
+links the observation review and model predictions for each function. They use
+the 11 official returns per function and the 10 December cohort refresh.
+
 ## Round 11 return
 
 - [Official observations](round_11_observations.ipynb) reconciles all eight evaluated inputs with the prepared batch and shows the change in each record.

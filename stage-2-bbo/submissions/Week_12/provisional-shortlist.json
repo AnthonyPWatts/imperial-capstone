@@ -1,0 +1,793 @@
+{
+  "round": 12,
+  "status": "provisional_awaiting_review",
+  "based_on_round": 11,
+  "cohort_snapshot": "2026-12-10",
+  "source_sha256": {
+    "submissions/round-11-results.json": "4392f634944ee0c1e22a5b268a6bbb1ab3fe37330d368b792cce2f52d2ee5f08",
+    "submissions/Week_11/proposals.json": "bb3a6e444b29e9a1f076a4deaaf7f85dfb8731d72ebc4759825ffe34dac0e52f",
+    "data/cohort/2026-12-10/standings-audit.json": "86378f3627ddefd70ce35b64cb49065e087eb15c9359bfd692ca6361d49fb3b3",
+    "data/historical-cohort/2024/intake-audit.json": "25b0185681a4853c76a7195dd8b4a9810afef9b33197790bc3445e756e336571",
+    "side-quests/round-10-shape-study/results.json": "e9147624bfc3ab1e8d7a97dd76ba7e90bf27790f8a5daf29e9e75dd300055e0b",
+    "notebooks/Shared/week_12_review.py": "e5ee80bf5096609b6ff703cbdc6e4f2f9101af6df487886d2a1967b97e106fe0"
+  },
+  "functions": [
+    {
+      "alternatives": {
+        "Official best": {
+          "components": {
+            "Two oscillating Gaussian sources": 1.9999999996761322
+          },
+          "point": [
+            0.62854,
+            0.62854
+          ],
+          "portal_input": "0.628540-0.628540",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 1.9999999996761322
+        },
+        "Week 11 input": {
+          "components": {
+            "Two oscillating Gaussian sources": 1.9999999996761322
+          },
+          "point": [
+            0.62854,
+            0.62854
+          ],
+          "portal_input": "0.628540-0.628540",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 1.9999999996761322
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Two oscillating Gaussian sources": 1.9976100748133911
+        },
+        "point": [
+          0.62854,
+          0.627834
+        ],
+        "portal_input": "0.628540-0.627834",
+        "previous_official_rounds": [],
+        "value": 1.9976100748133911
+      },
+      "distinct_external_training_locations": 0,
+      "function": 1,
+      "historical_rows": 107,
+      "incumbent_score": 1.9999999996761817,
+      "metric": "predicted score",
+      "model_maximum": [
+        0.62854,
+        0.62854
+      ],
+      "modelled_probe_cost": 0.002389924862741033,
+      "official_rows": 21,
+      "peer_rows": 46,
+      "practical_margin": 0.005,
+      "reason": "Test a fresh near-peak input. The model maximum already has an official score.",
+      "status": "provisional",
+      "weights": {
+        "Two oscillating Gaussian sources": 1.0
+      }
+    },
+    {
+      "alternatives": {
+        "Best GP challenger": {
+          "components": {
+            "additive raw GP": 0.42048890064634176,
+            "joint raw GP": 0.11327644707481749,
+            "x1 raw GP": 0.2332713738559971
+          },
+          "point": [
+            0.494879,
+            0.391089
+          ],
+          "portal_input": "0.494879-0.391089",
+          "previous_official_rounds": [],
+          "value": 0.29615889189401706
+        },
+        "Official best": {
+          "components": {
+            "additive raw GP": 0.21476711950410837,
+            "joint raw GP": 0.27398258118428587,
+            "x1 raw GP": 0.19332264934149324
+          },
+          "point": [
+            0.5,
+            0.5
+          ],
+          "portal_input": "0.500000-0.500000",
+          "previous_official_rounds": [
+            10,
+            11
+          ],
+          "value": 0.4033221435302729
+        },
+        "Repeat at 0.500000-0.500000": {
+          "components": {
+            "additive raw GP": 0.21476711950410837,
+            "joint raw GP": 0.27398258118428587,
+            "x1 raw GP": 0.19332264934149324
+          },
+          "point": [
+            0.5,
+            0.5
+          ],
+          "portal_input": "0.500000-0.500000",
+          "previous_official_rounds": [
+            10,
+            11
+          ],
+          "value": 0.4033221435302729
+        },
+        "Repeat at 0.702637-0.926564": {
+          "components": {
+            "additive raw GP": 0.007001106729258335,
+            "joint raw GP": 0.013179631611266736,
+            "x1 raw GP": 0.017935596297284105
+          },
+          "point": [
+            0.702637,
+            0.926564
+          ],
+          "portal_input": "0.702637-0.926564",
+          "previous_official_rounds": [
+            0
+          ],
+          "value": 0.008724136000981373
+        },
+        "Week 11 input": {
+          "components": {
+            "additive raw GP": 0.21476711950410837,
+            "joint raw GP": 0.27398258118428587,
+            "x1 raw GP": 0.19332264934149324
+          },
+          "point": [
+            0.5,
+            0.5
+          ],
+          "portal_input": "0.500000-0.500000",
+          "previous_official_rounds": [
+            10,
+            11
+          ],
+          "value": 0.4033221435302729
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "additive raw GP": 0.21476711950410837,
+          "joint raw GP": 0.27398258118428587,
+          "x1 raw GP": 0.19332264934149324
+        },
+        "point": [
+          0.5,
+          0.5
+        ],
+        "portal_input": "0.500000-0.500000",
+        "previous_official_rounds": [
+          10,
+          11
+        ],
+        "value": 0.4033221435302729
+      },
+      "distinct_external_training_locations": 124,
+      "function": 2,
+      "historical_rows": 96,
+      "incumbent_score": 0.7986495515875982,
+      "metric": "chance of exceeding official best",
+      "official_rows": 21,
+      "peer_rows": 43,
+      "predictive_q10_median_q90": [
+        0.6762755970632341,
+        0.7833613332640108,
+        0.9152508506892862
+      ],
+      "reason": "Compare a fresh GP challenger with repeat locations on the chance that a single draw beats the official record.",
+      "repeat_observations": 8,
+      "status": "provisional",
+      "weights": {
+        "additive raw GP": 0.4,
+        "joint raw GP": 0.1,
+        "x1 raw GP": 0.5
+      }
+    },
+    {
+      "alternatives": {
+        "Best GP challenger": {
+          "components": {
+            "additive negative square GP": 0.8923348895215256,
+            "additive raw GP": 0.5461351728411203,
+            "joint negative square GP": 0.9468205708055462
+          },
+          "point": [
+            0.521193,
+            0.538324,
+            0.470811
+          ],
+          "portal_input": "0.521193-0.538324-0.470811",
+          "previous_official_rounds": [],
+          "value": 0.7246835993097251
+        },
+        "Official best": {
+          "components": {
+            "additive negative square GP": 0.5176910028067948,
+            "additive raw GP": 0.4990963545777752,
+            "joint negative square GP": 0.36574002474919304
+          },
+          "point": [
+            0.52,
+            0.61,
+            0.45
+          ],
+          "portal_input": "0.520000-0.610000-0.450000",
+          "previous_official_rounds": [
+            8
+          ],
+          "value": 0.49319858088652485
+        },
+        "Repeat at 0.492581-0.611593-0.340176": {
+          "components": {
+            "additive negative square GP": 1.6522684995184003e-10,
+            "additive raw GP": 0.01163428391254777,
+            "joint negative square GP": 2.818015211294197e-11
+          },
+          "point": [
+            0.492581,
+            0.611593,
+            0.340176
+          ],
+          "portal_input": "0.492581-0.611593-0.340176",
+          "previous_official_rounds": [
+            0
+          ],
+          "value": 0.003878094683455093
+        },
+        "Week 11 input": {
+          "components": {
+            "additive negative square GP": 0.6015588840147459,
+            "additive raw GP": 0.5725225732143814,
+            "joint negative square GP": 0.38465754282780973
+          },
+          "point": [
+            0.52086,
+            0.629486,
+            0.471253
+          ],
+          "portal_input": "0.520860-0.629486-0.471253",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 0.56535059449587
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "additive negative square GP": 0.8923348895215256,
+          "additive raw GP": 0.5461351728411203,
+          "joint negative square GP": 0.9468205708055462
+        },
+        "point": [
+          0.521193,
+          0.538324,
+          0.470811
+        ],
+        "portal_input": "0.521193-0.538324-0.470811",
+        "previous_official_rounds": [],
+        "value": 0.7246835993097251
+      },
+      "distinct_external_training_locations": 135,
+      "function": 3,
+      "historical_rows": 101,
+      "incumbent_score": -0.004952000821836788,
+      "metric": "chance of exceeding official best",
+      "official_rows": 26,
+      "peer_rows": 42,
+      "predictive_q10_median_q90": [
+        -0.014662426406182639,
+        -0.002358144636531536,
+        0.007859032002379356
+      ],
+      "reason": "Compare a fresh GP challenger with repeat locations on the chance that a single draw beats the official record.",
+      "repeat_observations": 0,
+      "status": "provisional",
+      "weights": {
+        "additive negative square GP": 0.4,
+        "additive raw GP": 0.5,
+        "joint negative square GP": 0.1
+      }
+    },
+    {
+      "alternatives": {
+        "Official axis waves favourite": {
+          "components": {
+            "Official axis waves": 0.9391185884872257,
+            "Pooled Matérn GP": 0.5215303068838075,
+            "Pooled radial and axis waves": 0.15103361308447205
+          },
+          "point": [
+            0.425452,
+            0.425302,
+            0.425366,
+            0.425735
+          ],
+          "portal_input": "0.425452-0.425302-0.425366-0.425735",
+          "previous_official_rounds": [],
+          "value": 0.38510452631509406
+        },
+        "Official best": {
+          "components": {
+            "Official axis waves": 0.6594834695588823,
+            "Pooled Matérn GP": 0.6439012151095511,
+            "Pooled radial and axis waves": 0.453780618443858
+          },
+          "point": [
+            0.419096,
+            0.40606,
+            0.3642,
+            0.426466
+          ],
+          "portal_input": "0.419096-0.406060-0.364200-0.426466",
+          "previous_official_rounds": [
+            7
+          ],
+          "value": 0.5242183908891833
+        },
+        "Pooled Matérn GP favourite": {
+          "components": {
+            "Official axis waves": 0.6898513263495349,
+            "Pooled Matérn GP": 0.7126679537030647,
+            "Pooled radial and axis waves": 0.48768358168663717
+          },
+          "point": [
+            0.415234,
+            0.367298,
+            0.357958,
+            0.415305
+          ],
+          "portal_input": "0.415234-0.367298-0.357958-0.415305",
+          "previous_official_rounds": [],
+          "value": 0.5607239550540044
+        },
+        "Pooled radial and axis waves favourite": {
+          "components": {
+            "Official axis waves": 0.24114136217894888,
+            "Pooled Matérn GP": 0.07447032937085574,
+            "Pooled radial and axis waves": 1.1939088034452308
+          },
+          "point": [
+            0.3919,
+            0.392182,
+            0.38803,
+            0.392252
+          ],
+          "portal_input": "0.391900-0.392182-0.388030-0.392252",
+          "previous_official_rounds": [],
+          "value": 0.8437730957212228
+        },
+        "Week 11 input": {
+          "components": {
+            "Official axis waves": 0.24607983914757092,
+            "Pooled Matérn GP": 0.07589121590984682,
+            "Pooled radial and axis waves": 1.1733361540557556
+          },
+          "point": [
+            0.39128,
+            0.392192,
+            0.38723,
+            0.391775
+          ],
+          "portal_input": "0.391280-0.392192-0.387230-0.391775",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 0.8317775815141186
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Official axis waves": 0.24114136217894888,
+          "Pooled Matérn GP": 0.07447032937085574,
+          "Pooled radial and axis waves": 1.1939088034452308
+        },
+        "point": [
+          0.3919,
+          0.392182,
+          0.38803,
+          0.392252
+        ],
+        "portal_input": "0.391900-0.392182-0.388030-0.392252",
+        "previous_official_rounds": [],
+        "value": 0.8437730957212228
+      },
+      "distinct_external_training_locations": 146,
+      "function": 4,
+      "historical_rows": 116,
+      "incumbent_score": 0.6660895989337701,
+      "metric": "predicted score",
+      "official_rows": 41,
+      "peer_rows": 42,
+      "reason": "Recheck the inherited wave and GP ensemble after its Week 11 miss. The components can favour different peaks.",
+      "status": "provisional",
+      "weights": {
+        "Official axis waves": 0.25,
+        "Pooled Matérn GP": 0.1,
+        "Pooled radial and axis waves": 0.65
+      }
+    },
+    {
+      "alternatives": {
+        "Official best": {
+          "components": {
+            "Four squared power sums": 8662.405001248304
+          },
+          "point": [
+            0.999999,
+            0.999999,
+            0.999999,
+            0.999999
+          ],
+          "portal_input": "0.999999-0.999999-0.999999-0.999999",
+          "previous_official_rounds": [
+            2
+          ],
+          "value": 8662.405001248304
+        },
+        "Week 11 input": {
+          "components": {
+            "Four squared power sums": 8612.46114610928
+          },
+          "point": [
+            0.999353,
+            0.999353,
+            0.999353,
+            0.999353
+          ],
+          "portal_input": "0.999353-0.999353-0.999353-0.999353",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 8612.46114610928
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Four squared power sums": 8612.508713626361
+        },
+        "point": [
+          0.998707,
+          0.998707,
+          0.999999,
+          0.999999
+        ],
+        "portal_input": "0.998707-0.998707-0.999999-0.999999",
+        "previous_official_rounds": [],
+        "value": 8612.508713626361
+      },
+      "distinct_external_training_locations": 0,
+      "function": 5,
+      "historical_rows": 106,
+      "incumbent_score": 8662.405001248297,
+      "metric": "predicted score",
+      "model_maximum": [
+        0.999999,
+        0.999999,
+        0.999999,
+        0.999999
+      ],
+      "modelled_probe_cost": 49.896287621942975,
+      "official_rows": 31,
+      "peer_rows": 41,
+      "practical_margin": 100.0,
+      "reason": "Test a fresh near-peak input. The model maximum already has an official score.",
+      "status": "provisional",
+      "weights": {
+        "Four squared power sums": 1.0
+      }
+    },
+    {
+      "alternatives": {
+        "Official best": {
+          "components": {
+            "Official symmetric pyramid": -0.020168071373106056,
+            "Pooled asymmetric pyramid": -0.03508531637376322,
+            "Pooled symmetric pyramid": -0.02972066095032111
+          },
+          "point": [
+            0.415446,
+            0.370229,
+            0.652604,
+            0.763869,
+            0.109806
+          ],
+          "portal_input": "0.415446-0.370229-0.652604-0.763869-0.109806",
+          "previous_official_rounds": [
+            10
+          ],
+          "value": -0.02861484134839442
+        },
+        "Official symmetric pyramid centre": {
+          "components": {
+            "Official symmetric pyramid": 0.01692393766591449,
+            "Pooled asymmetric pyramid": -0.026176223109416696,
+            "Pooled symmetric pyramid": -0.0407198072772903
+          },
+          "point": [
+            0.421324,
+            0.363026,
+            0.658362,
+            0.779439,
+            0.108249
+          ],
+          "portal_input": "0.421324-0.363026-0.658362-0.779439-0.108249",
+          "previous_official_rounds": [],
+          "value": -0.027009520663468303
+        },
+        "Pooled asymmetric pyramid centre": {
+          "components": {
+            "Official symmetric pyramid": -0.011722413221160632,
+            "Pooled asymmetric pyramid": 0.002178865724161483,
+            "Pooled symmetric pyramid": -0.018705435010032634
+          },
+          "point": [
+            0.423548,
+            0.363972,
+            0.658768,
+            0.767099,
+            0.09586
+          ],
+          "portal_input": "0.423548-0.363972-0.658768-0.767099-0.095860",
+          "previous_official_rounds": [],
+          "value": -0.014176185542129115
+        },
+        "Pooled symmetric pyramid centre": {
+          "components": {
+            "Official symmetric pyramid": -0.021106100121107918,
+            "Pooled asymmetric pyramid": -0.013712389387983803,
+            "Pooled symmetric pyramid": -0.002526663053936451
+          },
+          "point": [
+            0.417221,
+            0.363517,
+            0.650094,
+            0.766391,
+            0.096034
+          ],
+          "portal_input": "0.417221-0.363517-0.650094-0.766391-0.096034",
+          "previous_official_rounds": [],
+          "value": -0.007920409417477847
+        },
+        "Week 11 input": {
+          "components": {
+            "Official symmetric pyramid": -0.025589067197168802,
+            "Pooled asymmetric pyramid": -0.017102675110974408,
+            "Pooled symmetric pyramid": -0.010245375456161554
+          },
+          "point": [
+            0.418414,
+            0.366033,
+            0.650506,
+            0.764372,
+            0.094493
+          ],
+          "portal_input": "0.418414-0.366033-0.650506-0.764372-0.094493",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": -0.014342708752584931
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Official symmetric pyramid": -0.021105187709026696,
+          "Pooled asymmetric pyramid": -0.013711418627671446,
+          "Pooled symmetric pyramid": -0.002527165565677114
+        },
+        "point": [
+          0.417221,
+          0.363517,
+          0.650095,
+          0.766391,
+          0.096034
+        ],
+        "portal_input": "0.417221-0.363517-0.650095-0.766391-0.096034",
+        "previous_official_rounds": [],
+        "value": -0.00792040795364618
+      },
+      "distinct_external_training_locations": 143,
+      "function": 6,
+      "historical_rows": 106,
+      "incumbent_score": 0.03157870594324545,
+      "metric": "predicted score",
+      "official_rows": 31,
+      "peer_rows": 43,
+      "reason": "Compare the component centres with the best point of the refitted piecewise-linear ensemble.",
+      "status": "provisional",
+      "weights": {
+        "Official symmetric pyramid": 0.2,
+        "Pooled asymmetric pyramid": 0.15,
+        "Pooled symmetric pyramid": 0.65
+      }
+    },
+    {
+      "alternatives": {
+        "Official best": {
+          "components": {
+            "Sign-reversed Hartmann-6": 3.322356465374949
+          },
+          "point": [
+            0.201222,
+            0.150353,
+            0.47781,
+            0.27524,
+            0.311726,
+            0.657232
+          ],
+          "portal_input": "0.201222-0.150353-0.477810-0.275240-0.311726-0.657232",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 3.322356465374949
+        },
+        "Week 11 input": {
+          "components": {
+            "Sign-reversed Hartmann-6": 3.322356465374949
+          },
+          "point": [
+            0.201222,
+            0.150353,
+            0.47781,
+            0.27524,
+            0.311726,
+            0.657232
+          ],
+          "portal_input": "0.201222-0.150353-0.477810-0.275240-0.311726-0.657232",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 3.322356465374949
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Sign-reversed Hartmann-6": 3.3223680113931553
+        },
+        "point": [
+          0.201689,
+          0.150011,
+          0.476874,
+          0.275332,
+          0.311652,
+          0.657301
+        ],
+        "portal_input": "0.201689-0.150011-0.476874-0.275332-0.311652-0.657301",
+        "previous_official_rounds": [],
+        "value": 3.3223680113931553
+      },
+      "distinct_external_training_locations": 0,
+      "formula_check": {
+        "starters": {
+          "count": 30,
+          "identical": 30,
+          "max_abs_error": 0.0,
+          "mean_abs_error": 0.0
+        },
+        "weekly": {
+          "count": 11,
+          "identical": 6,
+          "max_abs_error": 8.881784197001252e-16,
+          "mean_abs_error": 2.4223047810003414e-16
+        }
+      },
+      "function": 7,
+      "historical_rows": 116,
+      "incumbent_score": 3.322356465374949,
+      "metric": "predicted score",
+      "official_rows": 41,
+      "peer_rows": 44,
+      "reason": "Use the formula peak that was proposed for Week 11. The portal evaluated the earlier four-source point.",
+      "status": "provisional",
+      "weights": {
+        "Sign-reversed Hartmann-6": 1.0
+      }
+    },
+    {
+      "alternatives": {
+        "Official best": {
+          "components": {
+            "Separable quadratic": 9.999999999999991
+          },
+          "point": [
+            0.1,
+            0.15,
+            0.13,
+            0.15,
+            0.8,
+            0.5,
+            0.2,
+            0.6
+          ],
+          "portal_input": "0.100000-0.150000-0.130000-0.150000-0.800000-0.500000-0.200000-0.600000",
+          "previous_official_rounds": [
+            10
+          ],
+          "value": 9.999999999999991
+        },
+        "Week 11 input": {
+          "components": {
+            "Separable quadratic": 9.99499991202839
+          },
+          "point": [
+            0.1,
+            0.15,
+            0.158868,
+            0.15,
+            0.8,
+            0.5,
+            0.2,
+            0.441886
+          ],
+          "portal_input": "0.100000-0.150000-0.158868-0.150000-0.800000-0.500000-0.200000-0.441886",
+          "previous_official_rounds": [
+            11
+          ],
+          "value": 9.99499991202839
+        }
+      },
+      "based_on_round": 11,
+      "candidate": {
+        "components": {
+          "Separable quadratic": 9.99527534041359
+        },
+        "point": [
+          0.1,
+          0.15,
+          0.13,
+          0.15,
+          0.888738,
+          0.5,
+          0.2,
+          0.688738
+        ],
+        "portal_input": "0.100000-0.150000-0.130000-0.150000-0.888738-0.500000-0.200000-0.688738",
+        "previous_official_rounds": [],
+        "value": 9.99527534041359
+      },
+      "distinct_external_training_locations": 0,
+      "function": 8,
+      "historical_rows": 126,
+      "incumbent_score": 10.0,
+      "metric": "predicted score",
+      "model_maximum": [
+        0.1,
+        0.15,
+        0.13,
+        0.15,
+        0.8,
+        0.5,
+        0.2,
+        0.6
+      ],
+      "modelled_probe_cost": 0.004724659586401003,
+      "official_rows": 51,
+      "peer_rows": 40,
+      "practical_margin": 0.01,
+      "reason": "Test a fresh near-peak input. The model maximum already has an official score.",
+      "status": "provisional",
+      "weights": {
+        "Separable quadratic": 1.0
+      }
+    }
+  ]
+}

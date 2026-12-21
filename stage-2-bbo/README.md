@@ -1,5 +1,12 @@
 # Stage 2: choosing the next experiment
 
+**Round 12 evaluated on 14 December 2026.** All eight inputs matched the reviewed
+batch. F4, F6 and F7 set new bests. The 271 official observations leave one
+evaluation per function. The [Week 13 recommendations](submissions/Week_13/README.md)
+are ready for review. [Official results](notebooks/round_12_observations.ipynb) ·
+[Forecasts](notebooks/round_12_forecast_review.ipynb) ·
+[Cohort comparison](notebooks/round_12_cohort_comparison.ipynb)
+
 **Round 11 evaluated on 4 December 2026.** There are **263 official observations**
 and two queries left per function. F1, F2 and F7 set new personal bests.
 The portal evaluated the earlier F7 candidate. Hartmann-6 predicted its score

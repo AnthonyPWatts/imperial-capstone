@@ -7,7 +7,7 @@ The [Module 14 overview](../README.md) and strategy reflection use the fixed
 through round 2**, with 12, 12, 17, 32, 22, 22, 32 and 42 rows for Functions 1–8.
 The submitted Week 3 queries were selected from that evidence.
 
-The accumulated data include the eleventh-query return. Week 5–10 snapshots
+The accumulated data include the twelfth-query return. Week 5–10 snapshots
 contain returns through rounds 4–9 respectively. Use the Week 3 snapshots
 to reproduce the Module 14 decisions.
 
@@ -49,18 +49,63 @@ The local `import-verification-2026-09-24.json` records file hashes and checks.
 See the [intake notes](../docs/module-12-intake.md) for the official data link and
 submission rules. Do not add the supplied arrays to the repository.
 
-## Current accumulated observations through round 11
+## Current accumulated observations through round 12
+
+The email received on 14 December 2026 at 02:19 GMT contained the twelve
+cumulative rounds. Both attachments agree with the eleven earlier returns,
+the sixteen result lines in the email body and the [reviewed Week 12 batch](../submissions/Week_12/submissions.txt).
+F4, F6 and F7 improved. The arrays and CSVs now contain 22, 22, 27, 42, 32,
+32, 42 and 52 observations, totalling **271**. The [Round 12 record](../submissions/round-12-results.json)
+retains the hashes of the source files and evaluated batch.
+
+With the authorised starter arrays and the twelve local round directories
+restored, rebuild from the capstone repository root.
+
+~~~powershell
+.\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 12
+~~~
+
+## Current-cohort refresh on 21 December 2026
+
+Of 25 known repositories, nine changed, thirteen were unchanged, one was
+empty and two were unavailable. This refresh covers the existing list.
+The live discussion required sign-in. Six histories contributed 129 additional
+scored records, bringing the audit to 470 validly formatted pairs.
+Another 34 scored rows failed input checks and 104 inputs had no output.
+
+The replacement log corrected 16 historical inputs across two full rounds.
+For both rounds, the revised F1, F5, F7 and F8 inputs reproduce the reported
+scores to within 1e−9. Both versions remain in the audit. A separate history
+with 60 rows contains unresolved mismatches across these functions. Excluding
+that history leaves **410 rows from five contributors** for comparisons before
+coordinate checks. Each entrant–function–round appears once. Repeats in distinct rounds count separately.
+
+The ignored folder `cohort/2026-12-21/` contains the branch audit, changed
+paths, source files pinned to commits, their hashes, `build_snapshot.py`,
+`standings-audit.json` and eight CSVs. Rebuilding the audit uses the
+10 December snapshot as its baseline. The [2024 archive](../side-quests/historical-cohort-2024/README.md)
+retains 874 separate rows including 185 additional starters. The
+[final query record](../submissions/Week_13/README.md) identifies their role.
+
+Published sources include the
+[corrected submission log](https://github.com/tomxandrews/bbocapstone-s1/blob/354c356ddb4d90791a8f76718c669c2c1287f0c3/data/submissions_log.csv),
+[query history](https://github.com/mkamar17/bbocapstone/blob/b5b78dde023df613888009519048f3f17b1dc226/project/stage-two/query_history.py),
+[notebook history](https://github.com/kosina/bbocapstone/blob/618d102869aa7a898bacecd45561503474111947/capstone_bbo.ipynb),
+[query log](https://github.com/originalaby/imperial-ml-capstone/blob/bb778fdc29cb5c9037493e9d8288b79b8d0272ff/data/queries.csv)
+and [weekly submissions](https://github.com/Avi-techAI/capstone_project/blob/d5b6189b016d3c4ce62e61c281da6eb542d94215/black_box_optimisation/data/submissions.json).
+
+## Previous accumulated observations through round 11
 
 The 4 December 2026 email at 12:11 GMT adds one measurement per function.
 Both cumulative attachments agree with the ten preceding rounds. Seven
 points match the primary proposals. F7 matches the earlier candidate recorded
-in the frozen forecast file. The local arrays and CSVs now contain 21, 21,
+in the frozen forecast file. The local arrays and CSVs then contained 21, 21,
 26, 41, 31, 31, 41 and 51 observations, totalling **263**.
 [Round 11 results and source hashes](../submissions/round-11-results.json) ·
 [Evaluated inputs](../submissions/Week_11/confirmed-inputs.txt)
 
-To rebuild from the authorised starter arrays and local source folders
-`rounds/round-01/` through `rounds/round-11/`, run from the Capstone root.
+For historical recovery only, run the following in a separate checkout with
+exactly eleven source rounds.
 
 ~~~powershell
 .\run-python.ps1 stage-2-bbo/scripts/import_round_results.py --round 11
@@ -83,6 +128,23 @@ read the result records and frozen predictions in Git. The updated histories are
 [query history](https://github.com/mkamar17/bbocapstone/blob/100983f6351c7fbbe8a551f4b823a755accdcb5e/project/stage-two/query_history.py) ·
 [weekly submissions](https://github.com/Avi-techAI/capstone_project/blob/68635e4813433cae117405d1a2d8f42ee4077ca1/black_box_optimisation/data/submissions.json) ·
 [function histories](https://github.com/arwelbrown/black-box-capstone/tree/09a6265b93a6828c55214ce17f4a276bf660fb10/history).
+
+## Current-cohort refresh on 10 December 2026
+
+All 25 known public repository addresses were revisited. Eight changed, 13
+had unchanged branches, two were empty and two were unavailable. Three supplied
+69 additional scored records. The dated snapshot contains 341 accepted
+entrant–function–round records from six entrants. Its audit flags 27 scored
+records with invalid inputs and 96 published inputs awaiting a score.
+
+The local `cohort/2026-12-10/` directory contains branch heads, changed-file
+lists, pinned source copies with SHA-256 hashes, the rebuild script, the audit
+and eight function CSVs. The [Week 12 notebook index](../submissions/Week_12/initial-proposal.md)
+describes how these rows enter each calculation. The 4 December snapshot is
+the baseline. Three updated histories supplied additional scores:
+[published feedback](https://github.com/tomxandrews/bbocapstone-s1/blob/3ec138e98d047e6820c280b74311bac6204851ac/data_manager.py),
+[notebook history](https://github.com/kosina/bbocapstone/blob/ba39036cd1c283424f3882aa3a6e868c36793bab/capstone_bbo.ipynb)
+and [function histories](https://github.com/arwelbrown/black-box-capstone/tree/cd7451e9a1c7d2a0cacab6099d826d2645f624b8/history).
 
 ## Previous accumulated observations through round 10
 

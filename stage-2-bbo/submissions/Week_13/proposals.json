@@ -1,0 +1,810 @@
+{
+  "round": 13,
+  "status": "recommended_not_submitted",
+  "based_on_round": 12,
+  "cohort_snapshot": "2026-12-21",
+  "proposals": [
+    {
+      "function": 1,
+      "incumbent_score": 1.9999999996761817,
+      "official_observations": 22,
+      "peer_rows": 53,
+      "archive_rows": 107,
+      "model_rows": {
+        "Official": 22,
+        "Current cohort": 51,
+        "2024": 63
+      },
+      "point": [
+        0.628539,
+        0.62854
+      ],
+      "portal_input": "0.628539-0.628540",
+      "scores": {
+        "Fitted score": 1.999999996639271
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official best": {
+          "point": [
+            0.62854,
+            0.62854
+          ],
+          "portal_input": "0.628540-0.628540",
+          "scores": {
+            "Fitted score": 1.9999999996761326
+          },
+          "official_rounds": [
+            11
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.62854,
+            0.627834
+          ],
+          "portal_input": "0.628540-0.627834",
+          "scores": {
+            "Fitted score": 1.9976100748133916
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "untried_neighbours": 4,
+      "max_absolute_error": {
+        "Official": 4.951594689828198e-14,
+        "Current cohort": 4.907185768843192e-14,
+        "2024": 4.951594689828198e-14
+      },
+      "external_mismatches_over_1e_8": {
+        "Current cohort": 0,
+        "2024": 0
+      }
+    },
+    {
+      "function": 2,
+      "incumbent_score": 0.7986495515875982,
+      "official_observations": 22,
+      "peer_rows": 49,
+      "archive_rows": 96,
+      "model_rows": {
+        "Official": 22,
+        "Current cohort": 43,
+        "2024": 86
+      },
+      "point": [
+        0.5,
+        0.5
+      ],
+      "portal_input": "0.500000-0.500000",
+      "scores": {
+        "Record chance": 0.4022510292980983,
+        "Official": 0.2827194042300361,
+        "Current cohort": 0.05413019390263855,
+        "2024": 0.20744334921446866
+      },
+      "official_rounds": [
+        10,
+        11
+      ],
+      "alternatives": {
+        "Official local optimum": {
+          "point": [
+            0.502512,
+            0.436082
+          ],
+          "portal_input": "0.502512-0.436082",
+          "scores": {
+            "Record chance": 0.24487089611690688,
+            "Official": 0.3139615895132613,
+            "Current cohort": 0.12979279202688188,
+            "2024": 0.22176761341422307
+          },
+          "official_rounds": []
+        },
+        "Joint local choice": {
+          "point": [
+            0.499179,
+            0.436169
+          ],
+          "portal_input": "0.499179-0.436169",
+          "scores": {
+            "Record chance": 0.24888124393559682,
+            "Official": 0.30686069469698013,
+            "Current cohort": 0.12888120170755807,
+            "2024": 0.2529223846408689
+          },
+          "official_rounds": []
+        },
+        "Official best": {
+          "point": [
+            0.5,
+            0.5
+          ],
+          "portal_input": "0.500000-0.500000",
+          "scores": {
+            "Record chance": 0.4022510292980983,
+            "Official": 0.2827194042300361,
+            "Current cohort": 0.05413019390263855,
+            "2024": 0.20744334921446866
+          },
+          "official_rounds": [
+            10,
+            11
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.5,
+            0.39
+          ],
+          "portal_input": "0.500000-0.390000",
+          "scores": {
+            "Record chance": 0.20473886903393662,
+            "Official": 0.22988758065661638,
+            "Current cohort": 0.09387477527038046,
+            "2024": 0.26530553955213326
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "decision_weights": {
+        "Official": 0.5,
+        "Current cohort": 0.25,
+        "2024": 0.25
+      },
+      "external_draws": 8,
+      "above_record": 4,
+      "predictive_q10_median_q90": [
+        0.6238163770502965,
+        0.7826487855108408,
+        0.9152508506892862
+      ],
+      "retrospective_mae": {
+        "Official": 0.4762491050888814,
+        "Current cohort": 0.26844117543189494,
+        "2024": 0.05686879064642744,
+        "Round 8 best": 0.039821237207280175
+      }
+    },
+    {
+      "function": 3,
+      "incumbent_score": -0.004952000821836788,
+      "official_observations": 27,
+      "peer_rows": 52,
+      "archive_rows": 101,
+      "model_rows": {
+        "Official": 27,
+        "Current cohort": 50,
+        "2024": 96
+      },
+      "point": [
+        0.532693,
+        0.602508,
+        0.443265
+      ],
+      "portal_input": "0.532693-0.602508-0.443265",
+      "scores": {
+        "Record chance": 0.5659274888316208,
+        "Official": 0.3421379485184492,
+        "Current cohort": 0.816617515507718,
+        "2024": 0.7628165427818667
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official local optimum": {
+          "point": [
+            0.57,
+            0.608565,
+            0.441145
+          ],
+          "portal_input": "0.570000-0.608565-0.441145",
+          "scores": {
+            "Record chance": 0.45135411688205634,
+            "Official": 0.47521576513173946,
+            "Current cohort": 0.10396726461437858,
+            "2024": 0.7510176726503679
+          },
+          "official_rounds": []
+        },
+        "Joint local choice": {
+          "point": [
+            0.532693,
+            0.602508,
+            0.443265
+          ],
+          "portal_input": "0.532693-0.602508-0.443265",
+          "scores": {
+            "Record chance": 0.5659274888316208,
+            "Official": 0.3421379485184492,
+            "Current cohort": 0.816617515507718,
+            "2024": 0.7628165427818667
+          },
+          "official_rounds": []
+        },
+        "Official best": {
+          "point": [
+            0.52,
+            0.61,
+            0.45
+          ],
+          "portal_input": "0.520000-0.610000-0.450000",
+          "scores": {
+            "Record chance": 0.5397903560691626,
+            "Official": 0.26760104502219423,
+            "Current cohort": 0.8732252425391941,
+            "2024": 0.7507340916930678
+          },
+          "official_rounds": [
+            8
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.521193,
+            0.538324,
+            0.470811
+          ],
+          "portal_input": "0.521193-0.538324-0.470811",
+          "scores": {
+            "Record chance": 0.20964778336445558,
+            "Official": 0.010285279241773209,
+            "Current cohort": 0.03104320031459579,
+            "2024": 0.7869773746596801
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "decision_weights": {
+        "Official": 0.5,
+        "Current cohort": 0.25,
+        "2024": 0.25
+      },
+      "external_draws": 0,
+      "above_record": 0,
+      "predictive_q10_median_q90": [
+        -0.012418335495336625,
+        -0.003928939240886679,
+        0.004718289076089853
+      ],
+      "retrospective_mae": {
+        "Official": 0.007551503347443827,
+        "Current cohort": 0.007918867228557166,
+        "2024": 0.011799324080121434,
+        "Round 8 best": 0.008212191782346778
+      }
+    },
+    {
+      "function": 4,
+      "incumbent_score": 0.7384365752911006,
+      "official_observations": 42,
+      "peer_rows": 53,
+      "archive_rows": 116,
+      "model_rows": {
+        "Official": 42,
+        "Current cohort": 49,
+        "2024": 108
+      },
+      "point": [
+        0.415651,
+        0.415651,
+        0.360755,
+        0.415651
+      ],
+      "portal_input": "0.415651-0.415651-0.360755-0.415651",
+      "scores": {
+        "Smallest predicted gain": 0.008903591786233123,
+        "Official": 0.7505516057452492,
+        "With current": 0.7473400932152392,
+        "With 2024": 0.74935284779105,
+        "With both": 0.7476379595313628
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official local optimum": {
+          "point": [
+            0.417459,
+            0.417459,
+            0.362395,
+            0.417459
+          ],
+          "portal_input": "0.417459-0.417459-0.362395-0.417459",
+          "scores": {
+            "Smallest predicted gain": 0.004524771358391466,
+            "Official": 0.7681385673105271,
+            "With current": 0.7429612727873975,
+            "With 2024": 0.7564824961395467,
+            "With both": 0.7450868803637657
+          },
+          "official_rounds": []
+        },
+        "Official best": {
+          "point": [
+            0.412459,
+            0.415522,
+            0.359483,
+            0.419293
+          ],
+          "portal_input": "0.412459-0.415522-0.359483-0.419293",
+          "scores": {
+            "Smallest predicted gain": 0.0,
+            "Official": 0.7384365781501895,
+            "With current": 0.7384365014290061,
+            "With 2024": 0.7384365427923569,
+            "With both": 0.7384362901289576
+          },
+          "official_rounds": [
+            12
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.412459,
+            0.415522,
+            0.359483,
+            0.419293
+          ],
+          "portal_input": "0.412459-0.415522-0.359483-0.419293",
+          "scores": {
+            "Smallest predicted gain": 0.0,
+            "Official": 0.7384365781501895,
+            "With current": 0.7384365014290061,
+            "With 2024": 0.7384365427923569,
+            "With both": 0.7384362901289576
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "leave_one_out": {
+        "Official": {
+          "locations": 11,
+          "nearest": 11,
+          "local_mae": 0.12833294116987642,
+          "incumbent_holdout_error": 0.04792251559579249
+        },
+        "With current": {
+          "locations": 53,
+          "nearest": 12,
+          "local_mae": 0.0004766974970651361,
+          "incumbent_holdout_error": -0.00021094882734581756
+        },
+        "With 2024": {
+          "locations": 34,
+          "nearest": 12,
+          "local_mae": 0.04202924220795092,
+          "incumbent_holdout_error": -0.02640585525758224
+        },
+        "With both": {
+          "locations": 76,
+          "nearest": 12,
+          "local_mae": 0.0004747529354545004,
+          "incumbent_holdout_error": -0.0005599311642353136
+        }
+      }
+    },
+    {
+      "function": 5,
+      "incumbent_score": 8662.405001248297,
+      "official_observations": 32,
+      "peer_rows": 47,
+      "archive_rows": 106,
+      "model_rows": {
+        "Official": 32,
+        "Current cohort": 39,
+        "2024": 90
+      },
+      "point": [
+        0.999998,
+        0.999999,
+        0.999999,
+        0.999999
+      ],
+      "portal_input": "0.999998-0.999999-0.999999-0.999999",
+      "scores": {
+        "Fitted score": 8662.385626671934
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official best": {
+          "point": [
+            0.999999,
+            0.999999,
+            0.999999,
+            0.999999
+          ],
+          "portal_input": "0.999999-0.999999-0.999999-0.999999",
+          "scores": {
+            "Fitted score": 8662.405001248302
+          },
+          "official_rounds": [
+            2
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.998707,
+            0.998707,
+            0.999999,
+            0.999999
+          ],
+          "portal_input": "0.998707-0.998707-0.999999-0.999999",
+          "scores": {
+            "Fitted score": 8612.50871362636
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "untried_neighbours": 3,
+      "max_absolute_error": {
+        "Official": 7.275957614183426e-12,
+        "Current cohort": 6.821210263296962e-12,
+        "2024": 1.2136069926782511e-11
+      },
+      "external_mismatches_over_1e_8": {
+        "Current cohort": 0,
+        "2024": 0
+      }
+    },
+    {
+      "function": 6,
+      "incumbent_score": 0.05478096030725181,
+      "official_observations": 32,
+      "peer_rows": 52,
+      "archive_rows": 106,
+      "model_rows": {
+        "Official": 32,
+        "Current cohort": 49,
+        "2024": 103
+      },
+      "point": [
+        0.41795,
+        0.361634,
+        0.648967,
+        0.770821,
+        0.102447
+      ],
+      "portal_input": "0.417950-0.361634-0.648967-0.770821-0.102447",
+      "scores": {
+        "Mean score": -0.03805164582578034,
+        "Official": -0.04225546544866367,
+        "Current cohort": -0.03626502840407591,
+        "2024": -0.03143062400171813
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official centre": {
+          "point": [
+            0.415472,
+            0.362837,
+            0.648492,
+            0.772576,
+            0.10886
+          ],
+          "portal_input": "0.415472-0.362837-0.648492-0.772576-0.108860",
+          "scores": {
+            "Mean score": -0.03999205770730518,
+            "Official": -0.04053942729742703,
+            "Current cohort": -0.03839185062321945,
+            "2024": -0.040497525611147195
+          },
+          "official_rounds": []
+        },
+        "Current cohort centre": {
+          "point": [
+            0.411222,
+            0.354984,
+            0.645908,
+            0.77113,
+            0.101155
+          ],
+          "portal_input": "0.411222-0.354984-0.645908-0.771130-0.101155",
+          "scores": {
+            "Mean score": -0.041307920813199964,
+            "Official": -0.04520905112486662,
+            "Current cohort": -0.03175978311522352,
+            "2024": -0.0430537978878431
+          },
+          "official_rounds": []
+        },
+        "2024 centre": {
+          "point": [
+            0.423247,
+            0.363452,
+            0.651182,
+            0.769405,
+            0.089365
+          ],
+          "portal_input": "0.423247-0.363452-0.651182-0.769405-0.089365",
+          "scores": {
+            "Mean score": -0.044467400375696915,
+            "Official": -0.055625944728657485,
+            "Current cohort": -0.04694088117555361,
+            "2024": -0.019676830869919087
+          },
+          "official_rounds": []
+        },
+        "Official best": {
+          "point": [
+            0.418414,
+            0.366033,
+            0.650506,
+            0.764372,
+            0.109806
+          ],
+          "portal_input": "0.418414-0.366033-0.650506-0.764372-0.109806",
+          "scores": {
+            "Mean score": -0.04310408424886859,
+            "Official": -0.043461615626629216,
+            "Current cohort": -0.045874112951949195,
+            "2024": -0.03961899279026676
+          },
+          "official_rounds": [
+            12
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.418414,
+            0.366033,
+            0.650506,
+            0.764372,
+            0.109806
+          ],
+          "portal_input": "0.418414-0.366033-0.650506-0.764372-0.109806",
+          "scores": {
+            "Mean score": -0.04310408424886859,
+            "Official": -0.043461615626629216,
+            "Current cohort": -0.045874112951949195,
+            "2024": -0.03961899279026676
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "decision_weights": {
+        "Official": 0.5,
+        "Current cohort": 0.25,
+        "2024": 0.25
+      },
+      "diagnostics": {
+        "Official": {
+          "fitted_centre": [
+            0.4155701448577237,
+            0.3595734652435107,
+            0.646591925417492,
+            0.7754520188947704,
+            0.10978815408147036
+          ],
+          "residual_sd": 0.05785193967449599,
+          "free_slopes": [
+            1.1215752363109126,
+            1.0631406448307184,
+            0.9167386264355285,
+            1.0529409388536495,
+            0.9714998287546426
+          ]
+        },
+        "Current cohort": {
+          "fitted_centre": [
+            0.41257504312612014,
+            0.35422270411857754,
+            0.6474447626355372,
+            0.7722160294008742,
+            0.10304683087637637
+          ],
+          "residual_sd": 0.05057345603849632,
+          "free_slopes": [
+            0.9065290637423298,
+            1.1115459078300687,
+            1.08943292914068,
+            0.8764679392422366,
+            1.2239380514727725
+          ]
+        },
+        "2024": {
+          "fitted_centre": [
+            0.42407299077876714,
+            0.36333957029757963,
+            0.6507540725089368,
+            0.7689504207379138,
+            0.08869252207766026
+          ],
+          "residual_sd": 0.047183862236997234,
+          "free_slopes": [
+            0.9902273584708874,
+            0.9919276889071437,
+            1.0101142607329376,
+            1.038889620576917,
+            0.9989234678016603
+          ]
+        }
+      },
+      "retrospective_mae": {
+        "Official": 0.062331072296998524,
+        "Current cohort": 0.06247616336032698,
+        "2024": 0.07203064056105594,
+        "Round 8 best": 0.1660990941962092
+      }
+    },
+    {
+      "function": 7,
+      "incumbent_score": 3.3223680113931557,
+      "official_observations": 42,
+      "peer_rows": 52,
+      "archive_rows": 116,
+      "model_rows": {
+        "Official": 42,
+        "Current cohort": 50,
+        "2024": 113
+      },
+      "point": [
+        0.20169,
+        0.150011,
+        0.476874,
+        0.275332,
+        0.311652,
+        0.657301
+      ],
+      "portal_input": "0.201690-0.150011-0.476874-0.275332-0.311652-0.657301",
+      "scores": {
+        "Fitted score": 3.3223680113927174
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official best": {
+          "point": [
+            0.201689,
+            0.150011,
+            0.476874,
+            0.275332,
+            0.311652,
+            0.657301
+          ],
+          "portal_input": "0.201689-0.150011-0.476874-0.275332-0.311652-0.657301",
+          "scores": {
+            "Fitted score": 3.3223680113931553
+          },
+          "official_rounds": [
+            12
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.201689,
+            0.150011,
+            0.476874,
+            0.275332,
+            0.311652,
+            0.657301
+          ],
+          "portal_input": "0.201689-0.150011-0.476874-0.275332-0.311652-0.657301",
+          "scores": {
+            "Fitted score": 3.3223680113931553
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "untried_neighbours": 12,
+      "max_absolute_error": {
+        "Official": 8.881784197001252e-16,
+        "Current cohort": 8.881784197001252e-16,
+        "2024": 0.0
+      },
+      "external_mismatches_over_1e_8": {
+        "Current cohort": 0,
+        "2024": 0
+      }
+    },
+    {
+      "function": 8,
+      "incumbent_score": 10.0,
+      "official_observations": 52,
+      "peer_rows": 52,
+      "archive_rows": 126,
+      "model_rows": {
+        "Official": 52,
+        "Current cohort": 49,
+        "2024": 120
+      },
+      "point": [
+        0.1,
+        0.15,
+        0.13,
+        0.15,
+        0.8,
+        0.5,
+        0.2,
+        0.600001
+      ],
+      "portal_input": "0.100000-0.150000-0.130000-0.150000-0.800000-0.500000-0.200000-0.600001",
+      "scores": {
+        "Fitted score": 9.999999999999886
+      },
+      "official_rounds": [],
+      "alternatives": {
+        "Official best": {
+          "point": [
+            0.1,
+            0.15,
+            0.13,
+            0.15,
+            0.8,
+            0.5,
+            0.2,
+            0.6
+          ],
+          "portal_input": "0.100000-0.150000-0.130000-0.150000-0.800000-0.500000-0.200000-0.600000",
+          "scores": {
+            "Fitted score": 9.999999999999988
+          },
+          "official_rounds": [
+            10
+          ]
+        },
+        "Round 12": {
+          "point": [
+            0.1,
+            0.15,
+            0.13,
+            0.15,
+            0.888738,
+            0.5,
+            0.2,
+            0.688738
+          ],
+          "portal_input": "0.100000-0.150000-0.130000-0.150000-0.888738-0.500000-0.200000-0.688738",
+          "scores": {
+            "Fitted score": 9.995275340413587
+          },
+          "official_rounds": [
+            12
+          ]
+        }
+      },
+      "untried_neighbours": 16,
+      "max_absolute_error": {
+        "Official": 3.2862601528904634e-14,
+        "Current cohort": 4.66944301535932e-06,
+        "2024": 4.574118861455645e-14
+      },
+      "external_mismatches_over_1e_8": {
+        "Current cohort": 1,
+        "2024": 0
+      }
+    }
+  ],
+  "source_sha256": {
+    "submissions/round-01-results.json": "bf92396330a395e533261464b73a8d96d01b2c0f31d669bd17aa9bd44b905adc",
+    "submissions/round-02-results.json": "031ddebcb41d97f5af20c1731945c0d4942162a9c56b9ca462bbc8fd16812a21",
+    "submissions/round-03-results.json": "2b30dfb9fb8c8e93f93a8323d7b2b9ef526d5940d95ee870c2bf080ceba1db71",
+    "submissions/round-04-results.json": "b25e7a7ef06aa5857fd64f61f7f5fc602020e4ede49d404c5fd49a56df0ccdc4",
+    "submissions/round-05-results.json": "53677dcc082e9effe815120489c7439ee3e71701a5f5442cb50569fdedd1966b",
+    "submissions/round-06-results.json": "e4bde322ffbc75c22bf1e05b24869dfd6610d891a99b795c1fa51c36dde9f3f9",
+    "submissions/round-07-results.json": "8b2d25052c8fbe640d9e7e44bcb52f54776e8d97870c9e7b11e36545a49b4a8a",
+    "submissions/round-08-results.json": "321752e3c15c6fe6c6133a7e9241c0d9250aabadf15c0742670196a329e45d9b",
+    "submissions/round-09-results.json": "b064fe6f1aa7799f7d8103d39cb7c584564a9303d87a80627439a4aa52412acc",
+    "submissions/round-10-results.json": "309032dd47f80314fb6137b98dd0c7cc66fd0aae9595951831240906b70545b6",
+    "submissions/round-11-results.json": "4392f634944ee0c1e22a5b268a6bbb1ab3fe37330d368b792cce2f52d2ee5f08",
+    "submissions/round-12-results.json": "ceaf06240fe2fbb54f1013dd87acc974963e9920641020d06ab9b10e950d4631",
+    "data/cohort/2026-12-21/standings-audit.json": "fd4149bb31b6fb5efc5c51493c26478adb51a1cebc1fa3240f2f7142f096375a",
+    "data/historical-cohort/2024/intake-audit.json": "25b0185681a4853c76a7195dd8b4a9810afef9b33197790bc3445e756e336571",
+    "side-quests/round-10-shape-study/results.json": "e9147624bfc3ab1e8d7a97dd76ba7e90bf27790f8a5daf29e9e75dd300055e0b",
+    "notebooks/Shared/week_13_review.py": "72e0ca65e2ad3d78b885408b7f8a5b241907b29166958eb1a00e56e16605612a",
+    "submissions/Week_12/submissions.txt": "559bc5796b70fac7ffb13c00658cb0648b26dcaf33dd22a26858aed45af3cf9d",
+    "submissions/Week_12/initial-proposal.md": "09587b83f98aad17c119859a9e1109bc32d8fc90aae03b0ebaaf541a60c96a2a",
+    "submissions/Week_12/provisional-shortlist.json": "5aec24cffaebc5dfce2bbd47a69fab2aa1961777af3b7adbfde130ad4c776d22"
+  }
+}
