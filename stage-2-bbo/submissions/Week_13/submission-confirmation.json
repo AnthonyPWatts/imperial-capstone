@@ -1,0 +1,16 @@
+{
+  "week": 13,
+  "status": "submitted_awaiting_results",
+  "confirmed_on": "2026-12-21",
+  "source": "project_owner_confirmation",
+  "exact_portal_timestamp": null,
+  "results_status": "pending",
+  "latest_confirmed_feedback_round": 12,
+  "official_observations": 271,
+  "remaining_queries_per_function_after_submission": 0,
+  "submission_file": {
+    "path": "stage-2-bbo/submissions/Week_13/submissions.txt",
+    "sha256": "9dc66b55a207ea116c8f90b6a06bc534ea17ab63dc9629885dad1bb5c928d2b5"
+  },
+  "portal_submission_performed_by_this_workflow": false
+}

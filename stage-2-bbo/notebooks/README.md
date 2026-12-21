@@ -11,7 +11,9 @@ Weekly notebooks retain their data, assumptions, teaching steps and decisions.
 
 The [final query decisions](../submissions/Week_13/README.md) link the eight
 observation reviews and eight prediction notebooks. Each prediction notebook
-refits its models and checks its line against the proposed batch.
+refits its models and checks its line against the [submitted batch](../submissions/Week_13/submissions.txt).
+All eight recommendations were [submitted unchanged on 21 December 2026](../submissions/Week_13/submission-confirmation.json).
+The notebooks preserve the evidence available before the final results.
 
 - [Official observations](round_12_observations.ipynb) checks all eight inputs and the new records.
 - [Forecast review](round_12_forecast_review.ipynb) distinguishes the accepted queries from the first shortlist.

@@ -5,14 +5,15 @@ Certificate in Machine Learning and Artificial Intelligence.
 
 ## Current Stage 2 status
 
-**Round 11 evaluated on 4 December 2026.** There are **263 official observations**
-and two queries left per function. F1, F2 and F7 set new personal bests.
-The portal evaluated the earlier F7 candidate. Hartmann-6 predicted its score
-of 3.322356465 to the precision returned.
-[Observations](stage-2-bbo/notebooks/round_11_observations.ipynb) ·
-[Forecast review](stage-2-bbo/notebooks/round_11_forecast_review.ipynb) ·
-[Cohort comparison](stage-2-bbo/notebooks/round_11_cohort_comparison.ipynb) ·
-[Confirmed inputs and results](stage-2-bbo/submissions/Week_11/README.md)
+**Week 13 submitted on 21 December 2026.** All eight final queries were submitted
+as recommended. No queries remain. The final scores are pending.
+The **271 official observations** through Round 12 include new bests for F4, F6 and F7.
+[Submitted inputs](stage-2-bbo/submissions/Week_13/submissions.txt) ·
+[Decisions and confirmation](stage-2-bbo/submissions/Week_13/README.md) ·
+[Round 12 observations](stage-2-bbo/notebooks/round_12_observations.ipynb) ·
+[Forecast review](stage-2-bbo/notebooks/round_12_forecast_review.ipynb) ·
+[Cohort comparison](stage-2-bbo/notebooks/round_12_cohort_comparison.ipynb)
+
 The dated Module 14 summary below remains a separate historical snapshot.
 
 For the Module 21 round-ten snapshot, see the [query history datasheet](stage-2-bbo/docs/datasheet.md)

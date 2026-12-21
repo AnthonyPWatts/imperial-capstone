@@ -1,10 +1,21 @@
-# Week 13 recommendations
+# Week 13 submitted inputs
 
-**Prepared on 21 December 2026. Awaiting submission.** The [eight portal lines](submissions.txt) run from F1 to F8. The [course allocation](../../docs/module-12-intake.md) leaves one attempt per function. The working assumption is that each function keeps its best score across all 13 rounds. The course material reviewed does not specify how the leaderboard combines results.
+**Submission confirmed on 21 December 2026.** The project owner confirmed that all
+[eight inputs](submissions.txt) were submitted exactly as recommended, in F1 to F8 order.
+The [confirmation record](submission-confirmation.json) includes the file checksum.
+The [course allocation](../../docs/module-12-intake.md) is exhausted. The final results
+are pending, so the official record remains at 271 observations through Round 12.
+
+## Decision record before submission
+
+The [forecast snapshot](proposals.json) and notebooks preserve the pre-submission
+analysis. The confirmation above records the subsequent submission.
+
+The working assumption is that each function keeps its best score across all 13 rounds. The course material reviewed does not specify how the leaderboard combines results.
 
 [Round 12 observations](../../notebooks/round_12_observations.ipynb) · [Forecast review](../../notebooks/round_12_forecast_review.ipynb) · [Cohort comparison](../../notebooks/round_12_cohort_comparison.ipynb) · [Forecasts and alternatives](proposals.json)
 
-| Function | Recommended input | Official best | Decision | Executed notebooks |
+| Function | Submitted input | Official best | Decision | Executed notebooks |
 | --- | --- | ---: | --- | --- |
 | F1 | `0.628539-0.628540` | 1.999999999676 | Lower dial 1 by 0.000001 from Week 11. The two-source model predicts a loss of just 3.04 × 10⁻⁹. | [Observations](../../notebooks/Function_1/Week_13/observation_review.ipynb) · [Model](../../notebooks/Function_1/Week_13/model_predictions.ipynb) |
 | F2 | `0.500000-0.500000` | 0.798650 | Repeat the centre. It returned 0.755630 in Week 10 and 0.798650 in Week 11. The adjusted estimate of beating the record is 40% here and 25% at the best new local input. | [Observations](../../notebooks/Function_2/Week_13/observation_review.ipynb) · [Model](../../notebooks/Function_2/Week_13/model_predictions.ipynb) |
@@ -50,4 +61,4 @@ Run each notebook pair with the capstone kernel after restoring the dated data. 
 7. **Partition the data** — compare saved forecasts with Round 12, replay recent observations and hold out local F4 points. The final query remains unevaluated.
 8. **Select and train candidate methods** — refit the structural, Gaussian-process and absolute-distance models.
 9. **Evaluate and interpret the results** — compare each choice with the incumbent and record model disagreement.
-10. **Deploy and iterate** — prepare and check the eight portal lines. Reconcile the final return after submission.
+10. **Deploy and iterate** — all eight checked inputs were submitted unchanged. Compare them with the final return when it arrives.

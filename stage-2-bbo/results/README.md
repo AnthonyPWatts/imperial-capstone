@@ -1,5 +1,15 @@
 # Results
 
+**Week 13 submitted on 21 December 2026.** All [eight final inputs](../submissions/Week_13/submissions.txt)
+were [confirmed as submitted](../submissions/Week_13/submission-confirmation.json). Results are pending.
+
+**Round 12 evaluated on 14 December 2026.** All eight returned inputs matched the reviewed
+batch. F4, F6 and F7 improved. There are 271 confirmed observations.
+[Results](../submissions/round-12-results.json) ·
+[Observations](../notebooks/round_12_observations.ipynb) ·
+[Forecast review](../notebooks/round_12_forecast_review.ipynb) ·
+[Cohort comparison](../notebooks/round_12_cohort_comparison.ipynb)
+
 **Round 11 evaluated on 4 December 2026.** There are **263 official observations**
 and two queries left per function. F1, F2 and F7 set new personal bests.
 The portal evaluated the earlier F7 candidate. Hartmann-6 predicted its score

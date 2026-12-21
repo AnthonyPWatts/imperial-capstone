@@ -1,7 +1,10 @@
 # Submission log
 
-The [Week 13 recommendations](Week_13/README.md) include the final
-[eight proposed inputs](Week_13/submissions.txt) and their executed notebook pairs.
+**Week 13 submitted on 21 December 2026.** The project owner confirmed all
+[eight final inputs](Week_13/submissions.txt) were submitted as recommended.
+No queries remain. The final results are pending.
+[Confirmation](Week_13/submission-confirmation.json) · [Decisions and notebooks](Week_13/README.md)
+
 The [Round 12 results](round-12-results.json) confirmed all eight
 [reviewed Week 12 choices](Week_12/initial-proposal.md) on 14 December.
 F4, F6 and F7 improved.

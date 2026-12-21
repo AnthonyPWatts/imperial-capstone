@@ -1,9 +1,13 @@
-# Stage 2: choosing the next experiment
+# Stage 2: black-box optimisation
+
+**Week 13 submitted on 21 December 2026.** All [eight inputs](submissions/Week_13/submissions.txt)
+matched the [final recommendations](submissions/Week_13/README.md).
+The [confirmation](submissions/Week_13/submission-confirmation.json) records the last query
+for each function. No queries remain and the final scores are pending.
 
 **Round 12 evaluated on 14 December 2026.** All eight inputs matched the reviewed
-batch. F4, F6 and F7 set new bests. The 271 official observations leave one
-evaluation per function. The [Week 13 recommendations](submissions/Week_13/README.md)
-are ready for review. [Official results](notebooks/round_12_observations.ipynb) ·
+batch. F4, F6 and F7 set new bests, bringing the total to 271 official observations.
+[Official results](notebooks/round_12_observations.ipynb) ·
 [Forecasts](notebooks/round_12_forecast_review.ipynb) ·
 [Cohort comparison](notebooks/round_12_cohort_comparison.ipynb)
 

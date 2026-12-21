@@ -1,4 +1,5 @@
 """Check the final batch without access to the private course or peer files."""
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
@@ -29,6 +30,17 @@ class Week13Tests(unittest.TestCase):
             self.assertEqual(row["incumbent_score"], actual["best_after"])
             self.assertEqual(row["official_observations"], actual["observations"])
         self.assertEqual(sum(r["official_observations"] for r in self.rows), 271)
+
+    def test_confirmed_submission_matches_the_final_batch(self):
+        confirmation = json.loads((FOLDER / "submission-confirmation.json").read_bytes())
+        submitted = confirmation["submission_file"]
+        path = STAGE.parent / submitted["path"]
+        self.assertEqual(path, FOLDER / "submissions.txt")
+        self.assertEqual(sha256(path.read_bytes()).hexdigest(), submitted["sha256"])
+        self.assertEqual(confirmation["week"], 13)
+        self.assertEqual(confirmation["latest_confirmed_feedback_round"], 12)
+        self.assertEqual(confirmation["official_observations"], sum(r["observations"] for r in self.results))
+        self.assertEqual(confirmation["remaining_queries_per_function_after_submission"], 0)
 
     def test_only_noisy_centre_repeats_and_four_peaks_move_one_tick(self):
         self.assertEqual([r["function"] for r in self.rows if r["official_rounds"]], [2])
